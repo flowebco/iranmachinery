@@ -27,5 +27,19 @@
     };
   }
 
-  return { ease, getAnimationState, createAnimationClock };
+  function getMarkerPosition(renderer, progress) {
+    const position = Math.min(1, Math.max(0, progress));
+    if (renderer === '2d') return { x: -66 - 162 * position, y: -5 + 151 * position };
+
+    const pitch = 32 * Math.PI / 180;
+    const sin = Math.sin(pitch);
+    const cos = Math.cos(pitch);
+    return {
+      x: -0.66 + (-2.279 + 0.66) * position,
+      y: (0.17 + sin * 3.18) / cos + ((-1.356 + sin * 3.235) / cos - (0.17 + sin * 3.18) / cos) * position,
+      z: 3.18 + (3.235 - 3.18) * position
+    };
+  }
+
+  return { ease, getAnimationState, createAnimationClock, getMarkerPosition };
 });
