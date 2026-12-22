@@ -16,28 +16,48 @@ async function canvasSignature(page) {
   });
 }
 
-test.beforeEach(async ({ page }) => {
-  await page.route('https://cdn.jsdelivr.net/npm/three@latest/build/three.module.js', (route) => route.abort());
-  await page.addInitScript(() => {
-    const getContext = HTMLCanvasElement.prototype.getContext;
-    HTMLCanvasElement.prototype.getContext = function (type, ...args) {
-      if (type === 'webgl2') return null;
-      return getContext.call(this, type, ...args);
-    };
+test.describe('2D fallback renderer', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.route('https://cdn.jsdelivr.net/npm/three@latest/build/three.module.js', (route) => route.abort());
+    await page.addInitScript(() => {
+      const getContext = HTMLCanvasElement.prototype.getContext;
+      HTMLCanvasElement.prototype.getContext = function (type, ...args) {
+        if (type === 'webgl2') return null;
+        return getContext.call(this, type, ...args);
+      };
+    });
+  });
+
+  test('draws and updates the animation over time', async ({ page }) => {
+    await page.goto('/');
+    const canvas = page.locator('#studio');
+    await expect(canvas).toBeVisible();
+    await page.waitForFunction(() => window.iranMachineryAnimation && performance.now() > 4600);
+    await page.waitForTimeout(100);
+    const before = await canvasSignature(page);
+
+    await page.waitForTimeout(5400);
+    const after = await canvasSignature(page);
+
+    expect(before.visiblePixels).toBeGreaterThan(20);
+    expect(after.visiblePixels).toBeGreaterThan(20);
+    expect(after.signature).not.toBe(before.signature);
   });
 });
 
-test('the 2D fallback draws and updates the animation over time', async ({ page }) => {
+test('WebGL renderer creates a context and visibly advances the animation', async ({ page }) => {
+  const pageErrors = [];
+  page.on('pageerror', (error) => pageErrors.push(error.message));
   await page.goto('/');
+
   const canvas = page.locator('#studio');
-  await expect(canvas).toBeVisible();
+  await expect.poll(() => canvas.evaluate((element) => Boolean(element.getContext('webgl2')))).toBe(true);
   await page.waitForTimeout(300);
-  const before = await canvasSignature(page);
+  const before = await canvas.screenshot();
 
   await page.waitForTimeout(5400);
-  const after = await canvasSignature(page);
+  const after = await canvas.screenshot();
 
-  expect(before.visiblePixels).toBeGreaterThan(20);
-  expect(after.visiblePixels).toBeGreaterThan(20);
-  expect(after.signature).not.toBe(before.signature);
+  expect(after.equals(before)).toBe(false);
+  expect(pageErrors).toEqual([]);
 });
