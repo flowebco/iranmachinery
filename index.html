@@ -57,14 +57,42 @@ function show(type,item='',search=''){
 let html='';if(type==='catalog'){
 const title=search?'نتایج جست‌وجو':item||'جست‌وجوی ماشین‌آلات';
 html=`<h2>${title}</h2><label class="catalog-search-label" for="catalog-search">نام دستگاه یا صنعت</label><input id="catalog-search" type="search" placeholder="مثلاً دستگاه تراش CNC"><div class="list"></div>`;panel.innerHTML=html;
-const render=(q='')=>{let rows='';const query=q.trim().toLowerCase();for(let [industry,items] of Object.entries(categories))for(let machine of items)if((machine+industry).toLowerCase().includes(query))rows+=`<button data-open="contact" data-item="${machine}">${machine}${arrow}</button>`;$('.list').innerHTML=rows||'<p>موردی پیدا نشد. نام دستگاه یا صنعت دیگری را جست‌وجو کنید.</p>'};const input=$('#catalog-search');if(input){input.value=search;input.oninput=e=>render(e.target.value)}render(search);
+const render=(q='')=>{
+let rows='';
+const query=q.trim().toLowerCase();
+for(let [industry,items] of Object.entries(categories)){
+for(let machine of items){
+if((machine+industry).toLowerCase().includes(query)){
+rows+=`<button data-open="contact" data-item="${machine}">${machine}${arrow}</button>`;
+}
+}
+}
+$('.list').innerHTML=rows||'<p>موردی پیدا نشد. نام دستگاه یا صنعت دیگری را جست‌وجو کنید.</p>';
+};const input=$('#catalog-search');if(input){input.value=search;input.oninput=e=>render(e.target.value)}render(search);
 }else if(type==='membership'){panel.innerHTML=`<h2>درخواست عضویت شرکت</h2><p>برای پیگیری عضویت، نام شرکت و اطلاعات تماس را در ایمیل بنویسید.</p><a class="btn" href="mailto:info@iranmachinery.com?subject=${encodeURIComponent('درخواست عضویت شرکت')}">ارسال ایمیل درخواست عضویت ${arrow}</a>`
 }else{panel.innerHTML=`<h2>${item||'تماس با ما'}</h2><p>${item?'برای دریافت اطلاعات این دستگاه درخواست خود را ثبت کنید. ':''}نیازهای خود، مشخصات شرکت و روش تماس دلخواهتان را برای ما بفرستید.</p><a class="btn" href="mailto:info@iranmachinery.com?subject=${encodeURIComponent('درخواست: '+(item||'ماشین‌آلات صنعتی'))}">info@iranmachinery.com ${arrow}</a>`}
 if(!modal.open)modal.showModal()}
 document.querySelector('.hero-search').addEventListener('submit',e=>{e.preventDefault();show('catalog','',$('#hero-query').value)});
-document.addEventListener('click',e=>{const button=e.target.closest('button'),data=button?.dataset;if(data?.open)show(data.open,data.item);if(button?.matches('.close')||e.target===modal)modal.close()});
+document.addEventListener('click',e=>{
+const button=e.target.closest('button'),data=button?.dataset;
+if(data?.open){show(data.open,data.item)}
+if(button?.matches('.close')||e.target===modal){modal.close()}
+});
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;let elapsed=reducedMotion?2:0,prev=performance.now(),draw,px=0,py=0,tx=0,ty=0;addEventListener('pointermove',e=>{tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1});
-const {ease,getAnimationState,createAnimationClock,getMarkerPosition}=window.iranMachineryAnimation,animationClock=createAnimationClock(reducedMotion);function frame(now){requestAnimationFrame(frame);const dt=Math.min(.06,(now-prev)/1000);prev=now;if(!draw)return;if(!reducedMotion){px+=(tx-px)*.045;py+=(ty-py)*.045}elapsed=animationClock.advance(dt);const {drop,retract,release}=getAnimationState(elapsed);draw(elapsed,drop,retract,release)}requestAnimationFrame(frame);
+const {ease,getAnimationState,createAnimationClock,getMarkerPosition}=window.iranMachineryAnimation,animationClock=createAnimationClock(reducedMotion);function frame(now){
+requestAnimationFrame(frame);
+const dt=Math.min(.06,(now-prev)/1000);
+prev=now;
+if(!draw){return}
+if(!reducedMotion){
+px+=(tx-px)*.045;
+py+=(ty-py)*.045;
+}
+elapsed=animationClock.advance(dt);
+const {drop,retract,release}=getAnimationState(elapsed);
+draw(elapsed,drop,retract,release);
+}
+requestAnimationFrame(frame);
 </script>
 <script type="module">
 import * as T from 'https://cdn.jsdelivr.net/npm/three@latest/build/three.module.js';
