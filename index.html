@@ -10,10 +10,9 @@ header,main,.brand{direction:ltr}
 .copy,.features,dialog{direction:rtl}
 
 .hero-search{max-width:620px;margin-top:24px}
-.hero-search-label,.catalog-search-label{display:block;color:#13283f;font-size:14px;font-weight:700;margin-bottom:8px}
+.catalog-search-label{display:block;color:#13283f;font-size:14px;font-weight:700;margin-bottom:8px}
 .hero-search-control{display:flex;align-items:center;gap:8px;padding:8px;background:#fff;border:1px solid #bfcfdd;border-radius:12px}
 .hero-search-control:focus-within{outline:3px solid #fa7029;outline-offset:3px}
-.hero-search-control>svg{width:20px;margin-inline:4px;color:#50637a}
 .hero-search input{flex:1;min-width:0;border:0;background:transparent;padding:10px 4px;text-align:right;font-size:16px;outline:none}
 .hero-search .btn{flex:none;white-space:nowrap}
 
@@ -22,6 +21,7 @@ header,main,.brand{direction:ltr}
 @media(max-width:760px){.hero-search{width:min(100%,520px);margin:24px auto 0}.hero-search-control{gap:4px;padding:5px}.hero-search .btn{padding:0 12px}}
 .site-header{direction:rtl;display:grid;grid-template-columns:1fr auto 1fr;gap:20px}
 .site-header .brand{justify-self:start}
+.brand,.company-registration-cta,.hero-search .primary{flex-direction:row-reverse}
 .site-header .site-navigation{justify-self:center;gap:32px}
 .site-header .site-navigation>*{font-weight:600}
 .site-header .tools{justify-self:end}
@@ -40,7 +40,7 @@ header,main,.brand{direction:ltr}
   <div class="tools"><button type="button" class="btn company-registration-cta" data-open="membership">ثبت شرکت <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>
 </header>
 <main><section class="stage" aria-label="نمایش سه‌بعدی کارخانه، بازوی رباتیک و نمودار رشد"><canvas id="studio"></canvas></section>
-<section class="copy"><h1>ایران <span>ماشینری</span></h1><p>ماشین‌آلات صنعتی را بر اساس صنعت یا نام دستگاه پیدا کنید و برای نیاز خط تولیدتان با تأمین‌کننده ارتباط بگیرید.</p><form class="hero-search" role="search" aria-label="جست‌وجوی ماشین‌آلات"><label class="hero-search-label" for="hero-query">نام دستگاه یا صنعت</label><div class="hero-search-control"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="hero-query" name="q" type="search" placeholder="مثلاً دستگاه تراش CNC"><button class="btn primary" type="submit">جست‌وجو <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div></form></section>
+<section class="copy"><h1>ایران <span>ماشینری</span></h1><p>ماشین‌آلات صنعتی را بر اساس صنعت یا نام دستگاه پیدا کنید و برای نیاز خط تولیدتان با تأمین‌کننده ارتباط بگیرید.</p><form class="hero-search" role="search" aria-label="جست‌وجوی ماشین‌آلات"><div class="hero-search-control"><input id="hero-query" name="q" type="search" aria-label="نام دستگاه یا صنعت" placeholder="مثلاً دستگاه تراش CNC"><button class="btn primary" type="submit">جست‌وجو <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div></form></section>
 </main>
 <section class="features">
 <div class="benefit"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="m16 2 12 5v8q0 10-12 15Q4 25 4 15V7Z"/><path d="m10.5 15.5 4 4 7-8"/></svg><div><strong>جست‌وجو بر اساس صنعت</strong><small>پیدا کردن ماشین‌آلات مرتبط</small></div></div>

@@ -5,6 +5,9 @@ test('hero search opens the catalog with matching machines', async ({ page }) =>
   await page.goto('/');
 
   const search = page.locator('#hero-query');
+  await expect(search).toHaveAccessibleName('نام دستگاه یا صنعت');
+  await expect(page.locator('.hero-search-label')).toHaveCount(0);
+  await expect(page.locator('.hero-search-control > svg')).toHaveCount(0);
   await search.fill('تراش');
   await search.press('Enter');
 
@@ -35,6 +38,23 @@ test('header keeps its navigation and registration CTA aligned and accessible', 
   const brand = page.getByRole('link', { name: 'صفحهٔ اصلی ایران ماشینری' });
   const cta = page.getByRole('button', { name: 'ثبت شرکت' });
   const nav = page.getByRole('navigation', { name: 'ناوبری اصلی' });
+  const searchButton = page.locator('.hero-search .primary');
+  const textIsLeftOfIcon = (control) => control.evaluate((element) => {
+    const textNode = [...element.childNodes].find(
+      (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()
+    );
+    const icon = element.querySelector('svg');
+    if (!textNode || !icon) return false;
+
+    const textRange = document.createRange();
+    textRange.selectNodeContents(textNode);
+    return textRange.getBoundingClientRect().right <= icon.getBoundingClientRect().left;
+  });
+  const checkIconOrder = async () => {
+    for (const control of [brand, cta, searchButton]) {
+      expect(await textIsLeftOfIcon(control)).toBe(true);
+    }
+  };
 
   const checkAlignment = async () => {
     const [brandBox, ctaBox] = await Promise.all([brand.boundingBox(), cta.boundingBox()]);
@@ -44,6 +64,7 @@ test('header keeps its navigation and registration CTA aligned and accessible', 
   };
 
   await checkAlignment();
+  await checkIconOrder();
   const contrast = await cta.evaluate((element) => {
     const luminance = (color) => {
       const channels = color.match(/\d+/g).slice(0, 3).map(Number).map((value) => {
@@ -61,6 +82,7 @@ test('header keeps its navigation and registration CTA aligned and accessible', 
 
   await page.setViewportSize({ width: 390, height: 844 });
   await checkAlignment();
+  await checkIconOrder();
   await expect(nav.getByRole('link', { name: 'ناحیهٔ کاربری' })).toHaveAttribute('href', '/panel');
   await expect(nav.getByRole('link', { name: 'مقالات' })).toHaveAttribute('href', '/blog');
   await expect(nav.getByRole('button', { name: 'ارتباط' })).toBeVisible();
