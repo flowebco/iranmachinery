@@ -1,8 +1,7 @@
-(function (root, factory) {
-  const animationTimeline = factory();
+(function (root) {
+  const animationTimeline = { ease, getAnimationState, createAnimationClock, getMarkerPosition };
   if (typeof module === 'object' && module.exports) module.exports = animationTimeline;
   if (root) root.iranMachineryAnimation = animationTimeline;
-})(typeof globalThis === 'undefined' ? null : globalThis, function () {
   function ease(t) {
     t = Math.min(1, Math.max(0, t));
     return t * t * (3 - 2 * t);
@@ -40,6 +39,4 @@
       z: 3.18 + (3.235 - 3.18) * position
     };
   }
-
-  return { ease, getAnimationState, createAnimationClock, getMarkerPosition };
-});
+})(typeof globalThis === 'undefined' ? null : globalThis);
