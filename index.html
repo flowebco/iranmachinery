@@ -2,51 +2,133 @@
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ایران ماشینری — هاب ماشین‌آلات صنعتی</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:"Vazirmatn",Tahoma,Arial,sans-serif;direction:rtl;color:#13283f;background:linear-gradient(115deg,#dce8f2,#ebf2f7 67%,#e4eff8);min-height:100svh}button,input{font:inherit;color:inherit}button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}button{border:0;background:none;padding:0;font-weight:700}button:hover,a:hover{color:#ed5409}button:focus-visible,a:focus-visible{outline:3px solid #fa7029;outline-offset:5px}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}a{text-decoration:none;color:inherit}.wrap{width:min(89%,1510px);margin:auto}header,.brand,nav,.tools,.btn,.benefit{display:flex;align-items:center}header{height:clamp(84px,10.8vh,110px);justify-content:space-between;position:relative;z-index:5}.brand{font-weight:800;letter-spacing:-1.1px;font-size:clamp(19px,1.65vw,28px);gap:10px;white-space:nowrap}.brand svg{width:2em;height:1.75em;stroke:none;fill:#ff580a}nav,.tools{direction:rtl;gap:clamp(20px,2.55vw,48px);font-size:14px}.tools{gap:25px}.btn{background:#152a41;color:white;gap:15px;padding:0 23px;height:48px;border-radius:12px;font-size:14px;justify-content:center;transition:.2s}.btn:hover{background:#274764;color:white;transform:translateY(-2px)}.btn svg{width:19px}main{position:relative;display:grid;grid-template-columns:59% 41%;align-items:center;min-height:max(560px,calc(100svh - clamp(84px,10.8vh,110px) - clamp(132px,17vh,178px)));padding-bottom:2vh}.stage{position:relative;width:111%;margin-left:-8%;height:clamp(520px,min(47vw,73vh),830px);direction:ltr}canvas{width:100%;height:100%;display:block}.close{width:37px;height:37px;display:grid;place-items:center;border:1px solid #b9cbdc;border-radius:50%;background:#ffffff40}.copy{padding-left:3%;position:relative;z-index:1;text-align:right}h1{font-size:clamp(60px,6.45vw,111px);line-height:1.04;letter-spacing:0;margin:23px 0 24px;font-weight:800}h1 span{display:block;color:#fa5708}.copy p,dialog p{color:#50637a;font-size:clamp(16px,1.29vw,22px);line-height:1.75;font-weight:500;margin:0;max-width:25em}.primary{background:#fa5607;height:58px;box-shadow:0 9px 22px #ff5c0028;font-size:clamp(14px,1.06vw,18px);gap:18px;padding:0 24px}.primary:hover{background:#df4800}.features{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;border-top:1px solid #bfcfdd;min-height:clamp(132px,17vh,178px)}.benefit{gap:17px;justify-content:center;border-inline-start:1px solid #c1d1df}.benefit:first-child{border:none;justify-content:flex-start}.benefit:last-child{justify-content:flex-end}.benefit svg{width:38px;height:38px;stroke:#f85b10;stroke-width:1.6}.benefit strong{display:block;font-size:clamp(15px,1.2vw,20px);letter-spacing:0;font-weight:800}.benefit small{color:#596e83;font-size:clamp(12px,.98vw,16px);display:block;margin-top:5px;font-weight:500}dialog{width:min(92%,560px);border:none;color:inherit;border-radius:24px;padding:36px;box-shadow:0 18px 90px #13283f33}dialog::backdrop{background:#142d4a59;backdrop-filter:blur(6px)}dialog .close{position:absolute;right:20px;top:20px}dialog h2{font-size:30px;letter-spacing:-1px;margin:12px 32px 20px 0}dialog p{font-size:16px;margin-bottom:16px}dialog .btn{display:inline-flex;margin-top:15px}dialog input{display:block;width:100%;text-align:right;border:1px solid #bacbdb;padding:13px;border-radius:10px}.list{margin-top:18px;max-height:46vh;overflow:auto}.list button{display:flex;align-items:center;justify-content:space-between;padding:15px 4px;border-bottom:1px solid #dce8f2;width:100%;text-align:right}.list button svg{color:#fa5607}
+*{box-sizing:border-box}body{margin:0;font-family:"Vazirmatn",Tahoma,Arial,sans-serif;direction:rtl;color:#13283f;background:linear-gradient(115deg,#dce8f2,#ebf2f7 67%,#e4eff8);min-height:100svh}button,input{font:inherit;color:inherit}button,a{cursor:pointer;-webkit-tap-highlight-color:transparent}button{border:0;background:none;padding:0;font-weight:700}button:hover,a:hover{color:#ed5409}button:focus-visible,a:focus-visible{outline:3px solid #fa7029;outline-offset:5px}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}a{text-decoration:none;color:inherit}.wrap{width:min(89%,1510px);margin:auto}header,.brand,nav,.tools,.btn,.benefit{display:flex;align-items:center}header{height:clamp(84px,10.8vh,110px);justify-content:space-between;position:relative;z-index:5}.brand{font-weight:800;letter-spacing:-1.1px;font-size:clamp(19px,1.65vw,28px);gap:10px;white-space:nowrap}.brand svg{width:2.15em;height:1.75em;display:block;stroke:none}.brand svg .logo-arch{fill:#f64403}.brand svg .logo-accent{fill:#13283f}nav,.tools{direction:rtl;gap:clamp(20px,2.55vw,48px);font-size:14px}.tools{gap:25px}.btn{background:#152a41;color:white;gap:15px;padding:0 23px;height:48px;border-radius:12px;font-size:14px;justify-content:center;transition:.2s}.btn:hover{background:#274764;color:white;transform:translateY(-2px)}.btn svg{width:19px}main{position:relative;display:grid;grid-template-columns:59% 41%;align-items:center;min-height:max(560px,calc(100svh - clamp(84px,10.8vh,110px) - clamp(132px,17vh,178px)));padding-bottom:2vh}.stage{position:relative;width:111%;margin-left:-8%;height:clamp(520px,min(47vw,73vh),830px);direction:ltr}canvas{width:100%;height:100%;display:block}.close{width:37px;height:37px;display:grid;place-items:center;border:1px solid #b9cbdc;border-radius:50%;background:#ffffff40}.copy{padding-left:3%;position:relative;z-index:1;text-align:right}h1{font-size:clamp(36px,4.4vw,72px);line-height:1.12;letter-spacing:-1.2px;margin:18px 0 20px;font-weight:900;color:#13283f;white-space:nowrap}h1 span{display:inline;color:#f64403}.copy p,dialog p{color:#50637a;font-size:clamp(16px,1.29vw,22px);line-height:1.75;font-weight:500;margin:0;max-width:25em}.copy p{color:#4e6379;font-size:clamp(13.78px,1.05vw,17.1px);line-height:1.92;font-weight:400;max-width:27em;margin:0}.primary{background:#fa5607;height:58px;box-shadow:0 9px 22px #ff5c0028;font-size:clamp(14px,1.06vw,18px);gap:18px;padding:0 24px}.primary:hover{background:#df4800}.features{display:grid;grid-template-columns:repeat(4,1fr);align-items:center;border-top:1px solid #bfcfdd;min-height:clamp(132px,17vh,178px)}.benefit{gap:17px;justify-content:center;border-inline-start:1px solid #c1d1df}.benefit:first-child{border:none;justify-content:flex-start}.benefit:last-child{justify-content:flex-end}.benefit svg{width:38px;height:38px;stroke:#f85b10;stroke-width:1.6}.benefit strong{display:block;font-size:clamp(15px,1.2vw,20px);letter-spacing:0;font-weight:800}.benefit small{color:#596e83;font-size:clamp(12px,.98vw,16px);display:block;margin-top:5px;font-weight:500}dialog{width:min(92%,560px);border:none;color:inherit;border-radius:24px;padding:36px;box-shadow:0 18px 90px #13283f33}dialog::backdrop{background:#142d4a59;backdrop-filter:blur(6px)}dialog .close{position:absolute;right:20px;top:20px}dialog h2{font-size:30px;letter-spacing:-1px;margin:12px 32px 20px 0}dialog p{font-size:16px;margin-bottom:16px}dialog .btn{display:inline-flex;margin-top:15px}dialog input{display:block;width:100%;text-align:right;border:1px solid #bacbdb;padding:13px;border-radius:10px}.list{margin-top:18px;max-height:46vh;overflow:auto}.list button{display:flex;align-items:center;justify-content:space-between;padding:15px 4px;border-bottom:1px solid #dce8f2;width:100%;text-align:right}.list button svg{color:#fa5607}
 @media(max-width:1100px){.wrap{width:92%}nav{gap:18px}.tools{gap:14px}.btn{padding:0 16px;gap:10px}.benefit{gap:10px}.benefit svg{width:32px}.primary{height:52px}.copy{padding:0}.stage{margin-left:-6%}}
-@media(max-width:940px){.tools{gap:22px}main{grid-template-columns:56% 44%;min-height:515px}.stage{height:440px}.features{grid-template-columns:1fr 1fr;gap:26px;padding:30px 0}.benefit,.benefit:last-child{justify-content:flex-start;border:none}.copy p{font-size:15px}.primary{font-size:13px}}
-@media(max-width:760px){.wrap{width:89%}header{height:74px}.brand{font-size:19px;gap:6px}.tools{gap:14px}main{display:flex;flex-direction:column-reverse;padding:38px 0 20px;gap:20px}.copy{text-align:center}.copy p{margin:auto;max-width:370px}h1{font-size:clamp(54px,12vw,76px);margin:17px 0;line-height:1.02}.stage{width:111%;height:min(76vw,440px);margin:0}.benefit{align-items:flex-start;flex-direction:column}.features{gap:24px 10px}.benefit small{font-size:11px}.benefit strong{font-size:14px}.primary{height:49px}.btn{padding:0 14px}dialog{padding:26px}}
+@media(max-width:940px){.tools{gap:22px}main{grid-template-columns:56% 44%;min-height:515px}.stage{height:440px}.features{grid-template-columns:1fr 1fr;gap:26px;padding:30px 0}.benefit,.benefit:last-child{justify-content:flex-start;border:none}.copy p{font-size:clamp(13.78px,1.05vw,17.1px)}.primary{font-size:13px}}
+@media(max-width:760px){.wrap{width:89%}header{height:74px}.brand{font-size:19px;gap:6px}.tools{gap:14px}main{display:flex;flex-direction:column-reverse;padding:38px 0 20px;gap:20px}.copy{text-align:center}.copy p{margin:auto;max-width:360px}h1{font-size:clamp(32px,8.8vw,48px);margin:18px 0 20px;line-height:1.12;letter-spacing:-1.2px;white-space:normal}.stage{width:111%;height:min(76vw,440px);margin:0}.benefit{align-items:flex-start;flex-direction:column}.features{gap:24px 10px}.benefit small{font-size:11px}.benefit strong{font-size:14px}.primary{height:49px}.btn{padding:0 14px}dialog{padding:26px}}
 header,main,.brand{direction:ltr}
 .copy,.features,dialog{direction:rtl}
 
-.hero-search{max-width:620px;margin-top:24px}
-.catalog-search-label{display:block;color:#13283f;font-size:14px;font-weight:700;margin-bottom:8px}
-.hero-search-control{display:flex;align-items:center;gap:8px;padding:8px;background:#fff;border:1px solid #bfcfdd;border-radius:12px}
-.hero-search-control:focus-within{outline:3px solid #fa7029;outline-offset:3px}
-.hero-search input{flex:1;min-width:0;border:0;background:transparent;padding:10px 4px;text-align:right;font-size:16px;outline:none}
-.hero-search .btn{flex:none;white-space:nowrap}
+.hero-search{max-width:540px;margin-top:28px}
+.hero-search-control{display:flex;align-items:center;gap:10px;padding:7px 14px 7px 7px;border-radius:999px;background:linear-gradient(155deg,rgba(255,255,255,.56) 0%,rgba(255,255,255,.28) 100%);-webkit-backdrop-filter:blur(26px) saturate(195%);backdrop-filter:blur(26px) saturate(195%);border:1px solid rgba(255,255,255,.78);box-shadow:0 14px 34px rgba(19,40,63,.08),0 2px 6px rgba(19,40,63,.04),inset 0 1px 1.5px rgba(255,255,255,.96),inset 0 -1px 1px rgba(19,40,63,.05);transition:box-shadow .25s ease,background .25s ease,border-color .25s ease}
+.hero-search-control:focus-within{outline:none;background:linear-gradient(155deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.44) 100%);border-color:rgba(255,255,255,.95);box-shadow:0 18px 40px rgba(19,40,63,.12),0 0 0 3px rgba(246,68,3,.14),inset 0 1px 2px #fff}
+.hero-search input{flex:1;min-width:0;border:0;background:transparent;padding:10px 4px;text-align:right;font-size:14.5px;font-weight:500;color:#13283f;outline:none}
+.hero-search input::placeholder{color:#6b8096}
+.lg-round-submit{width:44px;height:44px;padding:0;min-width:44px;border-radius:999px;background:linear-gradient(155deg,rgba(26,51,78,.86),rgba(15,34,54,.76));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.24);box-shadow:0 6px 16px rgba(19,40,63,.16),inset 0 1px 1px rgba(255,255,255,.34);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none;transition:transform .2s cubic-bezier(.22,1,.36,1),background .2s ease,box-shadow .2s ease}
+.lg-round-submit:hover{background:linear-gradient(155deg,#f64403,#d93800);color:#fff;transform:scale(1.04)}
+.lg-round-submit svg{width:18px;height:18px;transform:scaleX(-1)}
 
 .catalog-search-label{margin:12px 0 8px}
 
-@media(max-width:760px){.hero-search{width:min(100%,520px);margin:24px auto 0}.hero-search-control{gap:4px;padding:5px}.hero-search .btn{padding:0 12px}}
-.site-header{direction:rtl;display:grid;grid-template-columns:1fr auto 1fr;gap:20px}
-.site-header .brand{justify-self:start}
+@media(max-width:760px){.hero-search{width:min(100%,520px);margin:24px auto 0}}
+.site-header{direction:rtl;display:flex;align-items:center;justify-content:space-between;gap:20px;height:auto;min-height:clamp(82px,10.6vh,106px);padding:18px 0}
+.header-cluster{display:flex;align-items:center;gap:24px;min-width:0}
+.header-divider{width:1px;height:28px;background:#bfcfdd;flex:none}
 .brand,.company-registration-cta,.hero-search .primary{flex-direction:row-reverse}
-.site-header .site-navigation{justify-self:center;gap:32px}
-.site-header .site-navigation>*{font-weight:600}
-.site-header .tools{justify-self:end}
-.company-registration-cta{min-width:142px;height:54px;padding-inline:24px;font-size:15px;font-weight:800;background:#152a41;color:#fff;border:2px solid #fa5607;box-shadow:0 8px 18px #13283f24}
-.company-registration-cta svg{color:#fa5607}
-.company-registration-cta:hover{background:#13283f;color:#fff}
-.company-registration-cta:hover svg{color:#fa5607}
-@media(max-width:940px){.site-header{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand action" "nav nav";height:auto;padding:16px 0;gap:14px 18px}.site-header .brand{grid-area:brand}.site-header .site-navigation{display:flex;grid-area:nav;justify-self:center;flex-wrap:wrap}.site-header .tools{grid-area:action}.site-header .tools>.company-registration-cta{display:flex;height:48px;min-width:128px}}
-@media(max-width:760px){.site-header .site-navigation{gap:20px}}
-@media(max-width:360px){.site-header{column-gap:10px}.site-header .brand{font-size:16px;gap:4px}.site-header .tools>.company-registration-cta{min-width:118px;padding-inline:10px;gap:8px;font-size:13px}}
+.site-header .brand{font-size:clamp(18px,1.45vw,24px);font-weight:700;letter-spacing:-.3px;line-height:1.2;gap:9px;color:#1f3750}
+.site-header .header-divider{height:16px;background:rgba(19,40,63,.09)}
+.site-header .site-navigation{display:flex;align-items:center;gap:28px;font-size:14.5px}
+.site-header .site-navigation>*{font-weight:500;line-height:1.35;color:#4a627a;text-decoration:none;padding-block:4px;border-bottom:2px solid transparent;white-space:nowrap;transition:color .18s ease,border-color .18s ease}
+.site-header .site-navigation>*:hover{color:#13283f;border-bottom-color:rgba(246,68,3,.55)}
+.site-header .tools{flex:none}
+.company-registration-cta{min-width:142px;height:46px;padding-inline:22px;font-size:14px;font-weight:700;letter-spacing:-.1px;border-radius:999px;background:linear-gradient(155deg,rgba(28,54,82,.72) 0%,rgba(16,35,55,.62) 100%);-webkit-backdrop-filter:blur(20px) saturate(185%);backdrop-filter:blur(20px) saturate(185%);color:#fff;border:1px solid rgba(255,255,255,.24);box-shadow:0 6px 16px rgba(19,40,63,.11),inset 0 1px 1px rgba(255,255,255,.3);transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s ease,background .2s ease}
+.company-registration-cta svg{color:#ff6a22}
+.company-registration-cta:hover{background:linear-gradient(155deg,rgba(32,62,94,.9) 0%,rgba(19,40,63,.8) 100%);color:#fff;box-shadow:0 14px 32px rgba(19,40,63,.28),inset 0 1px 1.5px rgba(255,255,255,.42),inset 0 -1px 1.5px rgba(246,68,3,.25);transform:translateY(-1px)}
+.company-registration-cta:hover svg{color:#ff6a22}
+.mobile-menu{display:block;position:relative;flex:none}
+.mobile-menu summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding-inline:16px;border-radius:999px;background:rgba(255,255,255,.36);-webkit-backdrop-filter:blur(20px) saturate(190%);backdrop-filter:blur(20px) saturate(190%);border:1px solid rgba(255,255,255,.74);box-shadow:0 8px 24px rgba(19,40,63,.08),0 1px 2px rgba(19,40,63,.05),inset 0 1px 1px rgba(255,255,255,.94),inset 0 -1px 1px rgba(19,40,63,.06);color:#13283f;font-size:13.5px;font-weight:600;transition:transform .2s cubic-bezier(.22,1,.36,1),background .2s ease,box-shadow .2s ease,border-color .2s ease,color .2s ease}
+.mobile-menu summary::-webkit-details-marker{display:none}
+.mobile-menu summary:hover{background:rgba(255,255,255,.52);box-shadow:0 10px 28px rgba(19,40,63,.11),inset 0 1px 1.5px #fff,inset 0 -1px 1px rgba(19,40,63,.07);transform:translateY(-.5px)}
+.mobile-menu[open] summary{background:linear-gradient(145deg,rgba(255,255,255,.68),rgba(255,255,255,.42));border-color:rgba(246,68,3,.36);color:#f64403;box-shadow:0 10px 26px rgba(19,40,63,.11),inset 0 1px 1.5px #fff,inset 0 -1px 1px rgba(246,68,3,.1)}
+.menu-bars{position:relative;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:18px;height:18px;flex:none}
+.menu-bars i{display:block;height:1.8px;border-radius:999px;background:currentColor;transform-origin:center;transition:transform .26s cubic-bezier(.22,1,.36,1),width .26s cubic-bezier(.22,1,.36,1),opacity .2s ease}
+.menu-bars i:first-child{width:18px}
+.menu-bars i:last-child{width:12px;align-self:flex-start}
+.mobile-menu[open] .menu-bars i:first-child{width:17px;transform:translateY(3.4px) rotate(45deg)}
+.mobile-menu[open] .menu-bars i:last-child{width:17px;transform:translateY(-3.4px) rotate(-45deg)}
+.mobile-menu-panel{position:absolute;top:calc(100% + 12px);inset-inline-start:0;min-width:248px;background:linear-gradient(155deg,rgba(255,255,255,.64) 0%,rgba(255,255,255,.38) 55%,rgba(235,242,247,.5) 100%);-webkit-backdrop-filter:blur(28px) saturate(210%);backdrop-filter:blur(28px) saturate(210%);border:1px solid rgba(255,255,255,.78);border-radius:22px;padding:8px;display:flex;flex-direction:column;gap:4px;box-shadow:0 22px 48px rgba(19,40,63,.16),0 4px 12px rgba(19,40,63,.06),inset 0 1px 1px rgba(255,255,255,.96),inset 0 -1px 2px rgba(19,40,63,.06);z-index:30;transform-origin:top right;animation:im-glass-in .24s cubic-bezier(.22,1,.36,1)}
+.mobile-menu-panel>*{position:relative;display:flex;align-items:center;justify-content:flex-start;gap:12px;min-height:48px;padding:0 14px;border-radius:14px;font-size:14.5px;font-weight:600;color:#13283f;text-align:right;width:100%;transition:background .18s ease,color .18s ease,box-shadow .18s ease,transform .18s ease}
+.mobile-menu-panel>* svg{width:18px;height:18px;stroke-width:1.75;color:#3d556e;flex:none;transition:color .18s ease,transform .18s ease}
+.mobile-menu-panel>*:hover,.mobile-menu-panel>*:active{background:rgba(255,255,255,.62);box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 2px 8px rgba(19,40,63,.05);color:#f64403}
+.mobile-menu-panel>*:hover svg,.mobile-menu-panel>*:active svg{color:#f64403;transform:scale(1.06)}
+.mobile-menu-panel>*+*:before{content:"";position:absolute;top:-2px;inset-inline:14px;height:1px;background:linear-gradient(90deg,transparent,rgba(19,40,63,.09),transparent)}
+@media(max-width:940px){
+  .site-header{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:12px;min-height:66px;padding:16px 0;border-bottom:1px solid transparent}
+  .header-cluster{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+  .site-header .brand{display:none}
+  .site-header .tools{flex:none}
+  .site-header .tools>.company-registration-cta{display:flex;height:44px;min-width:116px;padding-inline:16px;gap:8px;font-size:13px;border-radius:999px}
+}
+@media(max-width:420px){
+  .site-header{gap:8px;padding:10px 0}
+  .header-cluster{gap:8px}
+  .site-header .tools>.company-registration-cta{min-width:108px;height:42px;padding-inline:12px;gap:6px;font-size:12.5px}
+  .site-header .tools>.company-registration-cta svg{width:16px;height:16px}
+  .mobile-menu-panel{min-width:min(82vw,240px)}
+}
+@keyframes im-glass-in{from{opacity:0;transform:translateY(-8px) scale(.94)}to{opacity:1;transform:translateY(0) scale(1)}}
+.im-capsules{direction:rtl;margin:16px 0 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.im-cap{position:relative;display:flex;align-items:center;gap:14px;padding:16px 18px 16px 16px;border-radius:999px;background:linear-gradient(145deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.28) 100%);-webkit-backdrop-filter:blur(26px) saturate(210%);backdrop-filter:blur(26px) saturate(210%);border:1px solid rgba(255,255,255,.9);box-shadow:0 16px 32px -12px rgba(19,40,63,.13),0 3px 8px rgba(19,40,63,.04),inset 0 1.5px 2px #fff,inset 0 -1px 2px rgba(19,40,63,.06);overflow:hidden;transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease,border-color .28s ease}
+.im-cap::before{content:"";position:absolute;inset-block:-20%;inset-inline-start:-14px;width:96px;border-radius:50%;background:radial-gradient(circle,rgba(246,68,3,.16),transparent 68%);opacity:0;transition:opacity .28s ease;pointer-events:none}
+.im-cap:hover{transform:translateY(-4px) scale(1.015);border-color:rgba(246,68,3,.36);box-shadow:0 22px 42px -12px rgba(19,40,63,.18),0 6px 14px rgba(246,68,3,.08),inset 0 1.5px 2px #fff}
+.im-cap:hover::before{opacity:1}
+.im-tilt{width:54px;height:54px;flex:none;border-radius:18px;display:grid;place-items:center;background:linear-gradient(150deg,#1a3654,#11263c);box-shadow:0 10px 20px -6px rgba(19,40,63,.35),inset 0 1.5px 1.5px rgba(255,255,255,.28);transform:rotate(-8deg);transition:transform .32s cubic-bezier(.22,1,.36,1),background .28s ease}
+.im-cap:nth-child(even) .im-tilt{background:linear-gradient(145deg,#ff6d24,#e63f00);box-shadow:0 10px 20px -6px rgba(246,68,3,.42),inset 0 1.5px 1.5px rgba(255,255,255,.36);transform:rotate(7deg)}
+.im-cap:hover .im-tilt{transform:rotate(0deg) scale(1.06)}
+.im-tilt svg{width:28px;height:28px;stroke:none;transform:rotate(8deg);transition:transform .32s cubic-bezier(.22,1,.36,1)}
+.im-cap:nth-child(even) .im-tilt svg{transform:rotate(-7deg)}
+.im-cap:hover .im-tilt svg{transform:rotate(0deg)}
+.im-cap-text{min-width:0;position:relative;z-index:1}
+.im-cap-tag{display:inline-block;font-size:10.5px;font-weight:700;color:#f64403;letter-spacing:.2px;margin-bottom:2px}
+.im-cap-text strong{display:block;font-size:clamp(14px,1.02vw,16px);font-weight:800;color:#13283f;letter-spacing:-.2px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.im-cap-text small{display:block;margin-top:3px;font-size:11.8px;color:#52677d;line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1180px){.im-capsules{grid-template-columns:1fr 1fr;gap:14px}}
+@media(max-width:580px){.im-capsules{grid-template-columns:1fr}.im-cap{border-radius:26px}.im-cap-text small{white-space:normal}}
 </style></head><body>
 <div class="wrap">
 <header class="site-header">
-  <a class="brand" href="./" aria-label="صفحهٔ اصلی ایران ماشینری"><svg aria-hidden="true" viewBox="0 0 54 44"><path d="M12 27Q17 27 20 21L29 6C32 1 38 1 41 6L53 29C57 37 46 43 42 36L34 21 26 34C23 40 17 40 14 35Z"/><rect x="4.3" y="21" width="10" height="22" rx="5" transform="rotate(30 9 32)"/><circle cx="18.8" cy="15.5" r="5.4"/></svg>ایران ماشینری</a>
-  <nav class="site-navigation" aria-label="ناوبری اصلی"><a href="/panel">ناحیهٔ کاربری</a><a href="/blog">مقالات</a><button type="button" data-open="contact">ارتباط</button></nav>
+  <div class="header-cluster">
+    <a class="brand" href="./" aria-label="صفحهٔ اصلی ایران ماشینری">
+<svg aria-hidden="true" viewBox="0 0 60 46"><path class="logo-arch" d="M17.5 23.8C21.2 23.6 24.1 21.1 26.6 16.9L31.4 8.6C34.2 3.8 40.4 3.8 43.2 8.6L55.2 29.8C58.2 35.1 54.6 41.2 49.0 41.2C46.3 41.2 44.0 39.7 42.7 37.3L36.2 25.0L29.6 36.2C27.2 40.2 22.0 40.8 18.8 37.5L15.6 33.8C13.6 31.3 13.7 24.1 17.5 23.8Z"/><path class="logo-accent" d="M10.1 20.4C11.9 23.0 15.6 24.4 18.9 23.8L10.3 38.4C8.4 41.6 4.4 42.1 1.9 39.6C-0.2 37.5 -0.3 34.0 1.4 31.1L7.8 20.6C8.3 19.7 9.5 19.6 10.1 20.4Z"/><circle class="logo-accent" cx="18.2" cy="14.2" r="6.1"/></svg>ایران ماشینری</a>
+    <details class="mobile-menu">
+      <summary aria-label="باز کردن منو"><span class="menu-bars" aria-hidden="true"><i></i><i></i></span><span>منو</span></summary>
+      <div class="mobile-menu-panel">
+        <a href="/panel"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg><span>ناحیهٔ کاربری</span></a>
+        <a href="/blog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9"/></svg><span>مقالات</span></a>
+        <button type="button" data-open="contact"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8Z"/></svg><span>ارتباط</span></button>
+      </div>
+    </details>
+  </div>
   <div class="tools"><button type="button" class="btn company-registration-cta" data-open="membership">ثبت شرکت <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>
 </header>
 <main><section class="stage" aria-label="نمایش سه‌بعدی کارخانه، بازوی رباتیک و نمودار رشد"><canvas id="studio"></canvas></section>
-<section class="copy"><h1>ایران <span>ماشینری</span></h1><p>ماشین‌آلات صنعتی را بر اساس صنعت یا نام دستگاه پیدا کنید و برای نیاز خط تولیدتان با تأمین‌کننده ارتباط بگیرید.</p><form class="hero-search" role="search" aria-label="جست‌وجوی ماشین‌آلات"><div class="hero-search-control"><input id="hero-query" name="q" type="search" aria-label="نام دستگاه یا صنعت" placeholder="مثلاً دستگاه تراش CNC"><button class="btn primary" type="submit">جست‌وجو <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div></form></section>
+<section class="copy">
+<h1>ایران <span>ماشینری</span></h1>
+<p>ماشین‌آلات صنعتی مورد نیاز خط تولیدتان را بر اساس صنعت یا نام دستگاه بیابید و با سازندگان و تأمین‌کنندگان مرتبط مستقیماً ارتباط بگیرید.</p>
+<form class="hero-search" role="search" aria-label="جست‌وجوی ماشین‌آلات">
+    <div class="hero-search-control"><input name="q" type="search" enterkeyhint="search" autocomplete="off" aria-label="نام دستگاه یا صنعت" placeholder="جست‌وجوی دستگاه، خط تولید یا صنعت…"><button class="lg-round-submit" type="submit" aria-label="جست‌وجو"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
+</form>
+</section>
 </main>
-<section class="features">
-<div class="benefit"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="m16 2 12 5v8q0 10-12 15Q4 25 4 15V7Z"/><path d="m10.5 15.5 4 4 7-8"/></svg><div><strong>جست‌وجو بر اساس صنعت</strong><small>پیدا کردن ماشین‌آلات مرتبط</small></div></div>
-<div class="benefit"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="m16 2 7 4v8l7 4v8l-7 4-7-4-7 4-7-4v-8l7-4V6zM9 6l7 4 7-4M16 10v8L9 14m7 4 7-4M2 18l7 4 7-4 7 4 7-4M9 22v8m14-8v8m-7-12v8"/></svg><div><strong>فهرست ماشین‌آلات</strong><small>بررسی گزینه‌های موجود</small></div></div>
-<div class="benefit"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 4h18q2 0 2 2v11q0 2-2 2H11l-8 6v-6Q2 19 2 17V6q0-2 2-2ZM12 23h10l7 5V12M8 10h10M8 14h6"/></svg><div><strong>ارتباط با تأمین‌کننده</strong><small>برای پیگیری نیاز تولید</small></div></div>
-<div class="benefit"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 19v-4a12 12 0 0 1 24 0v7q0 6-9 6"/><rect x="3" y="14" width="6" height="10" rx="2"/><rect x="23" y="14" width="6" height="10" rx="2"/><rect x="14" y="26" width="5" height="4" rx="2"/></svg><div><strong>درخواست عضویت</strong><small>برای شرکت‌های ماشین‌سازی</small></div></div></section></div>
+<section class="im-capsules" aria-label="امکانات ایران ماشینری">
+  <div class="im-cap">
+    <span class="im-tilt"><svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="14" cy="14" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="m19.5 19.5 6 6" stroke="#ff7a33" stroke-width="3.4" stroke-linecap="round"/></svg></span>
+    <div class="im-cap-text"><span class="im-cap-tag">جست‌وجو</span><strong>بر اساس صنعت</strong><small>یافتن دستگاه مرتبط</small></div>
+  </div>
+  <div class="im-cap">
+    <span class="im-tilt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect x="5" y="16" width="22" height="10" rx="3" fill="#fff"/><rect x="8" y="9" width="8" height="9" rx="2" fill="#13283f"/><rect x="18" y="6" width="6" height="12" rx="2" fill="#13283f" opacity=".82"/></svg></span>
+    <div class="im-cap-text"><span class="im-cap-tag">کاتالوگ</span><strong>فهرست ماشین‌آلات</strong><small>مرور گزینه‌های موجود</small></div>
+  </div>
+  <div class="im-cap">
+    <span class="im-tilt"><svg aria-hidden="true" viewBox="0 0 32 32"><path d="M6 16h20" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="m19 9 7 7-7 7" fill="none" stroke="#ff7a33" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <div class="im-cap-text"><span class="im-cap-tag">ارتباط</span><strong>مستقیم با سازنده</strong><small>پیگیری نیاز خط تولید</small></div>
+  </div>
+  <div class="im-cap">
+    <span class="im-tilt"><svg aria-hidden="true" viewBox="0 0 32 32"><rect x="6" y="10" width="20" height="16" rx="3.5" fill="#fff"/><path d="M16 14v8M12 18h8" stroke="#f64403" stroke-width="2.8" stroke-linecap="round"/></svg></span>
+    <div class="im-cap-text"><span class="im-cap-tag">عضویت</span><strong>ویژه ماشین‌سازان</strong><small>ارسال درخواست شرکت</small></div>
+  </div>
+</section>
+</div>
 <dialog><button class="close" aria-label="بستن"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div id="panel"></div></dialog>
 <script src="/animation-timeline.cjs"></script>
 <script>
@@ -72,7 +154,7 @@ $('.list').innerHTML=rows||'<p>موردی پیدا نشد. نام دستگاه �
 }else if(type==='membership'){panel.innerHTML=`<h2>درخواست عضویت شرکت</h2><p>برای پیگیری عضویت، نام شرکت و اطلاعات تماس را در ایمیل بنویسید.</p><a class="btn" href="mailto:info@iranmachinery.com?subject=${encodeURIComponent('درخواست عضویت شرکت')}">ارسال ایمیل درخواست عضویت ${arrow}</a>`
 }else{panel.innerHTML=`<h2>${item||'تماس با ما'}</h2><p>${item?'برای دریافت اطلاعات این دستگاه درخواست خود را ثبت کنید. ':''}نیازهای خود، مشخصات شرکت و روش تماس دلخواهتان را برای ما بفرستید.</p><a class="btn" href="mailto:info@iranmachinery.com?subject=${encodeURIComponent('درخواست: '+(item||'ماشین‌آلات صنعتی'))}">info@iranmachinery.com ${arrow}</a>`}
 if(!modal.open)modal.showModal()}
-document.querySelector('.hero-search').addEventListener('submit',e=>{e.preventDefault();show('catalog','',$('#hero-query').value)});
+document.querySelector('.hero-search').addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;const active=[...f.querySelectorAll('input[name="q"]')].find(i=>i.offsetParent!==null);show('catalog','',active?.value||'')});
 document.addEventListener('click',e=>{
 const button=e.target.closest('button'),data=button?.dataset;
 if(data?.open){show(data.open,data.item)}
@@ -111,25 +193,217 @@ const factory=group(root,-2.26,0,-1.17);factory.rotation.y=-42*deg;plinth(factor
 for(let i=0;i<10;i++)box(hall,.922,.43,-.58+i*.129,.018,.175,.112,glass);box(hall,.93,.56,0,.035,.033,1.39,orange);box(hall,.936,.085,-.28,.043,.14,.84,orange);box(hall,.942,.21,.4,.04,.416,.36,orange);for(let i=0;i<8;i++)box(hall,.967,.024+i*.048,.4,.018,.045,.29,ice);
 const lift=group(hall,.025,.03,.55);box(lift,0,.088,0,.22,.137,.29,orange,.018);box(lift,0,.285,0,.22,.033,.24,orange,.01);for(let i of [-1,1]){for(let j of [-1,1]){cyl(lift,i*.104,.052,j*.085,.055,.041,black).rotation.z=pi/2;box(lift,i*.08,.207,j*.09,.015,.18,.016,black)}box(lift,i*.08,.158,.163,.018,.295,.022,dark);box(lift,i*.08,.019,.22,.028,.02,.145,steel)}
 let clouds=[];for(let i=0;i<2;i++){let z=-.49+i*.45,x=-1.095;box(factory,x,.23,z,.303,.2,.32,ice,.018);for(let j=0;j<5;j++)cyl(factory,x,.46+j*.262,z,.112-j*.006,.263,j%2?white:orange,.118-j*.006);cyl(factory,x,1.68,z,.09,.1);cyl(factory,x,1.732,z,.069,.004,dark);for(let j=0;j<8;j++){let puff=sphere(factory,x,1.8,z,1,smoke);puff.castShadow=false;clouds.push({puff,x,z,i,j})}let sx=-1.04+i*.28;for(let a of [-1,1])cyl(factory,sx+a*.081,.24,.572,.014,.24,steel);cyl(factory,sx,.503,.572,.113,.39,ice);sphere(factory,sx,.691,.572,.111,white);for(let h of [.345,.67])cyl(factory,sx,h,.572,.117,.025,orange);tube(factory,[[sx,.77,.57],[sx,.868,.54],[sx,.873,.41],[sx,.6,.26]],.032,orange)}
-// Sales chart
-const graph=group(root,2.28,0,-.48);graph.rotation.y=-39*deg;plinth(graph,3.25,1.02);const bars=[];
-function label(text){let c=document.createElement('canvas');c.width=320;c.height=160;let q=c.getContext('2d');q.font='bold 108px Arial';q.textAlign='center';q.fillStyle='#ed5005';q.fillText(text,160,116);let map=new T.CanvasTexture(c);map.colorSpace=T.SRGBColorSpace;let a=new T.Sprite(new T.SpriteMaterial({map,transparent:true,toneMapped:false,depthTest:false,rotation:-.29}));a.renderOrder=5;a.scale.set(.61,.305,1);return a}
-for(let i=0;i<4;i++){let g=group(graph,(i-1.5)*.752,.095,0),h=.47+i*.62,f=[.2,.4,.7,.9][i],lower=h*f,upper=h-lower;shade(g,0,0,.92,.92,.31);for(let [height,base,m] of [[lower,0,orange],[upper+.024,lower-.024,white]]){let b=box(g,0,base+.012,0,.39,.39,height,m,.012,.022);b.rotation.x=-pi/2;b.position.z=0}let l=label(['۲۰٪','۴۰٪','۷۰٪','۹۰٪'][i]);graph.add(l);bars.push({g,l,h})}
-function screen(p,x,v,z){p.position.set(x,(v+S*z)/C,z)}const arrowGroup=group(root);arrowGroup.rotation.x=-pitch+.13;const trend=new T.Shape();trend.moveTo(0,0);trend.lineTo(.64,.46);trend.quadraticCurveTo(.72,.51,.83,.53);trend.lineTo(1.1,.59);trend.lineTo(1.77,1.09);trend.lineTo(1.68,1.21);trend.lineTo(2.08,1.25);trend.lineTo(1.99,.87);trend.lineTo(1.88,.975);trend.lineTo(1.17,.46);trend.lineTo(.79,.36);trend.lineTo(.09,-.12);trend.closePath();extr(arrowGroup,trend,.125,.023,orange,0,0,0);
+// Sales progress chart — 3 live layout variants. Every variant follows reference.jpeg: four columns at
+// 20/40/70/90%, orange fill = exact percent, compact white cap on top, orange percent label above each
+// column, and a rising orange progress arrow from the short column to the tall one.
+const graph=group(root,2.28,0,-.48);graph.rotation.y=-39*deg;
+const pcts=[.2,.4,.7,.9],chartLabels=['۲۰٪','۴۰٪','۷۰٪','۹۰٪'];
+function label(text){
+  let c=document.createElement('canvas');c.width=320;c.height=160;let q=c.getContext('2d');
+  q.font='800 98px Vazirmatn,Arial';q.textAlign='center';q.textBaseline='middle';q.fillStyle='#f64403';q.fillText(text,160,86);
+  let map=new T.CanvasTexture(c);map.colorSpace=T.SRGBColorSpace;
+  let a=new T.Sprite(new T.SpriteMaterial({map,transparent:true,toneMapped:false,depthTest:false,rotation:-.16}));
+  a.renderOrder=5;a.scale.set(.56,.28,1);return a
+}
+// Reflection-only env for the chart (no scene.environment, so the logo and everything else are untouched):
+// a near-BLACK dome with slim pure-white strip lights. An env map also feeds diffuse + clearcoat light, so a
+// lit dome lifts every surface toward white and turns #ff5500 into pale peach; on a black dome (<1% diffuse)
+// only the strips show up — as crisp white reflection streaks. Strip x positions are where the chart's visible
+// faces actually look: camera yaw 45° − chart yaw 39° → front corner x≈30–130, right faces x≈240–440,
+// +X faces x≈862–910, top caps x≈640.
+const glossEnv=(()=>{const c=document.createElement('canvas');c.width=1024;c.height=512;const q=c.getContext('2d');
+  const g=q.createLinearGradient(0,0,0,512);g.addColorStop(0,'#0a0e14');g.addColorStop(.45,'#040609');g.addColorStop(1,'#010102');q.fillStyle=g;q.fillRect(0,0,1024,512);
+  q.filter='blur(2px)';q.fillStyle='#ffffff';
+  for(const x of [128,233,355,910,1010])q.fillRect(x,12,18,256);
+  q.filter='none';
+  const t=new T.CanvasTexture(c);t.mapping=T.EquirectangularReflectionMapping;t.colorSpace=T.SRGBColorSpace;
+  const pm=new T.PMREMGenerator(renderer),e=pm.fromEquirectangular(t).texture;pm.dispose();t.dispose();return e})();
+// The chart is built ON the WebGL logo's own materials: the orange surfaces are a clone of `orange` (the arch)
+// and the white ones copy `white` (the pill) field for field — colour, roughness, metalness, emissive — so the
+// body colour and the light gradient are the logo's by construction, not an approximation. On top of that we
+// only raise clearcoat (with a low clearcoatRoughness) and attach the strip-lit env, which adds pure specular
+// highlights on bevels/edges without tinting or lightening the base. The logo itself is not modified.
+const glossO=orange.clone();glossO.clearcoat=1;glossO.clearcoatRoughness=.03;glossO.reflectivity=.92;glossO.envMap=glossEnv;glossO.envMapIntensity=1.5;
+const glossW=new T.MeshPhysicalMaterial({color:white.color.clone(),roughness:white.roughness,metalness:white.metalness,clearcoat:.85,clearcoatRoughness:.05,reflectivity:.78,envMap:glossEnv,envMapIntensity:1});
+// One-piece column: a single rounded-rectangle prism with soft bevels. Orange and white are two material
+// groups on one continuous surface, using the exact WebGL logo materials (orange arch + white pill), so
+// colour, gloss and the lighting gradient along each column read the same as the logo — with a flush seam.
+function pillar(parent,x,y0,filled,cap,w,d,r){
+  const b=Math.min(.03,w*.07,filled*.22,cap*.22),H=filled+cap,hw=w/2,hd=d/2,q=Math.max(.006,Math.min(r,hw-b,hd-b)),N=5,S=4*(N+1);
+  const outline=ins=>{const a=hw-ins,c=hd-ins,rr=Math.max(.002,q-ins),p=[];const corner=(cx,cz,s)=>{for(let i=0;i<=N;i++){const t=s+i*Math.PI/2/N;p.push([cx+rr*Math.cos(t),cz+rr*Math.sin(t)])}};
+    corner(a-rr,c-rr,0);corner(-a+rr,c-rr,Math.PI/2);corner(-a+rr,-c+rr,Math.PI);corner(a-rr,-c+rr,Math.PI*1.5);return p};
+  // rings: [inset, y] — bottom bevel, orange wall, (flush seam), white wall, top bevel
+  const rings=[[b,0],[0,b],[0,filled],[0,filled],[0,H-b],[b,H]];
+  const pos=[],ico=[],icw=[],start=[],geo=new T.BufferGeometry();
+  rings.forEach(([ins,y])=>{start.push(pos.length/3);outline(ins).forEach(p=>pos.push(p[0],y,p[1]))});
+  const wall=(ra,rb,out)=>{const A0=start[ra],B0=start[rb];for(let j=0;j<S;j++){const j2=(j+1)%S;out.push(A0+j,B0+j2,A0+j2,A0+j,B0+j,B0+j2)}};
+  wall(0,1,ico);wall(1,2,ico);wall(3,4,icw);wall(4,5,icw);
+  const cb=pos.length/3;pos.push(0,0,0);const ct=pos.length/3;pos.push(0,H,0);
+  for(let j=0;j<S;j++){const j2=(j+1)%S;ico.push(cb,start[0]+j,start[0]+j2);icw.push(ct,start[5]+j2,start[5]+j)}
+  geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));geo.setIndex(ico.concat(icw));
+  geo.addGroup(0,ico.length,0);geo.addGroup(ico.length,icw.length,1);geo.computeVertexNormals();
+  return mesh(parent,geo,[glossO,glossW],x,y0,0)
+}
+// de Casteljau evaluation of a 2D Bezier control polygon (degree = pts.length - 1)
+function bez(P,t){let p=P.map(a=>[a[0],a[1]]);while(p.length>1){let n=[];for(let i=0;i<p.length-1;i++)n.push([p[i][0]+(p[i+1][0]-p[i][0])*t,p[i][1]+(p[i+1][1]-p[i][1])*t]);p=n}return p[0]}
+// Flat ribbon arrow: rounded tail, curved band of constant half-width w, arrowhead hw/hlen. Pivots at the tail.
+function ribbonArrow(parent,P,w=.068,hw=.17,hlen=.38,depth=.135){
+  const A=P[0],B=P[P.length-1],g=group(parent,A[0],A[1],-.02),N=40;
+  let th=0;for(let i=80;i>=0;i--){const t=i/80,p=bez(P,t);if(Math.hypot(B[0]-p[0],B[1]-p[1])>=hlen){th=t;break}}
+  const tp=bez(P,th),tl=Math.hypot(B[0]-tp[0],B[1]-tp[1])||1,nx=-(B[1]-tp[1])/tl,ny=(B[0]-tp[0])/tl,s=new T.Shape();
+  const edge=t=>{const p=bez(P,t),q=bez(P,Math.min(1,t+.012)),l=Math.hypot(q[0]-p[0],q[1]-p[1])||1;return [p[0]-A[0],p[1]-A[1],-(q[1]-p[1])/l,(q[0]-p[0])/l]};
+  const a0=Math.atan2(ny,nx);
+  s.moveTo(Math.cos(a0)*w,Math.sin(a0)*w);
+  for(let k=1;k<=10;k++){const a=a0+Math.PI*k/10;s.lineTo(Math.cos(a)*w,Math.sin(a)*w)}
+  for(let k=1;k<=N;k++){const [x,y,ux,uy]=edge(th*k/N);s.lineTo(x-ux*w,y-uy*w)}
+  s.lineTo(tp[0]-A[0]-nx*hw,tp[1]-A[1]-ny*hw);s.lineTo(B[0]-A[0],B[1]-A[1]);s.lineTo(tp[0]-A[0]+nx*hw,tp[1]-A[1]+ny*hw);
+  for(let k=N;k>=1;k--){const [x,y,ux,uy]=edge(th*k/N);s.lineTo(x+ux*w,y+uy*w)}
+  s.closePath();
+  extr(g,s,depth,.022,orange,0,0,0);return g
+}
+// Round 3D swoosh: tube along the Bezier + funnel collar + cone head. Pivots at the tail.
+function swoopArrow(parent,P,r=.064,hr=.168,hl=.36){
+  const A=P[0],B=P[P.length-1],g=group(parent,A[0],A[1],-.02);
+  let th=0;for(let i=80;i>=0;i--){const t=i/80,p=bez(P,t);if(Math.hypot(B[0]-p[0],B[1]-p[1])>=hl){th=t;break}}
+  const pts=[];for(let i=0;i<=44;i++){const p=bez(P,th*i/44);pts.push(new V(p[0]-A[0],p[1]-A[1],0))}
+  mesh(g,new T.TubeGeometry(new T.CatmullRomCurve3(pts),64,r,14,false),glossO);
+  sphere(g,0,0,0,r,glossO);
+  const base=pts[pts.length-1],tip=new V(B[0]-A[0],B[1]-A[1],0),dir=tip.clone().sub(base).normalize(),up=new V(0,1,0);
+  const collar=mesh(g,new T.CylinderGeometry(hr,hr*.5,.11,36),glossO);collar.quaternion.setFromUnitVectors(up,dir);collar.position.copy(base).addScaledVector(dir,-.03);
+  const head=mesh(g,new T.ConeGeometry(hr,hl,36),glossO);head.quaternion.setFromUnitVectors(up,dir);head.position.copy(tip).addScaledVector(dir,-hl/2);
+  return g
+}
+// ORIGINAL (baked): Calibrated Logo Capsules
+const chartOrig=group(graph),bars=[];
+{
+  const chart=chartOrig,maxH=1.8,baseY=.1;
+  shade(chart,0,0,3.85,1.28,.24);
+  box(chart,0,.045,0,3.3,.84,.09,white,.032,.36).rotation.x=-pi/2;
+  for(let i=0;i<4;i++){
+    const x=(i-1.5)*.74,f=pcts[i],filled=f*maxH,whiteH=.10+.08*(1-f),r=.185,g=group(chart,x,baseY,0);
+    // original pre-redesign build: stacked orange capsule + white capsule + orange divider ring, logo materials
+    cyl(g,0,filled/2,0,r,filled,orange,r);
+    cyl(g,0,filled+whiteH/2,0,r,whiteH,white,r);
+    cyl(g,0,filled,0,r+.018,.026,orange,r+.018);
+    const l=label(chartLabels[i]);chart.add(l);
+    bars.push({g,l,h:filled+whiteH});
+  }
+}
+const arrowOrig=ribbonArrow(chartOrig,[[-1.36,1.2],[.08,2.02],[1.26,2.86]]);
+// VARIANT 1 — Reference Row: crisp square beveled pillars on a flat white slab, horizon guide lines, ribbon arrow
+const chartV1=group(graph),barsV1=[],H1=1.76,base1=.085,cap1=.24;
+{
+  shade(chartV1,0,0,3.9,1.3,.24);
+  box(chartV1,0,.046,0,3.42,.9,.092,white,.024,.07).rotation.x=-pi/2;
+  for(const lvl of [0,.5,1])box(chartV1,0,base1+lvl*H1,-.3,3.02,.015,.015,ice,0,0);
+  for(let i=0;i<4;i++){
+    const x=(i-1.5)*.74,f=pcts[i],filled=f*H1,g=group(chartV1,x,base1,0);
+    pillar(g,0,0,filled,cap1,.47,.47,.06);
+    const l=label(chartLabels[i]);chartV1.add(l);
+    barsV1.push({g,l,h:filled+cap1});
+  }
+}
+const arrowV1=ribbonArrow(chartV1,[[-1.36,1.26],[.08,2.06],[1.26,2.9]]);
+// VARIANT 2 — Logo Arch Swoop: rounded logo-pill pillars on a flat pill-shaped white platform (reference-style, not round), 3D tube swoosh arrow
+const chartV2=group(graph),barsV2=[],H2=1.62,base2=.085,cap2=.24;
+{
+  shade(chartV2,0,0,3.72,1.34,.24);
+  box(chartV2,0,.046,0,3.42,.88,.092,white,.026,.42).rotation.x=-pi/2;
+  for(let i=0;i<4;i++){
+    const x=(i-1.5)*.74,f=pcts[i],filled=f*H2,g=group(chartV2,x,base2,0);
+    pillar(g,0,0,filled,cap2,.5,.44,.24);
+    const l=label(chartLabels[i]);chartV2.add(l);
+    barsV2.push({g,l,h:filled+cap2});
+  }
+}
+const arrowV2=swoopArrow(chartV2,[[-1.34,1.22],[-.5,1.6],[.45,2.25],[1.24,2.8]]);
+// VARIANT 3 — Stepped Terraces: white staircase slabs with orange riser inlays, slim square pillars, kinked ribbon arrow
+const chartV3=group(graph),barsV3=[],H3=1.55,base3=.085,cap3=.2,steps=[0,.07,.14,.21];
+{
+  shade(chartV3,0,0,3.9,1.36,.25);
+  for(let i=0;i<4;i++){
+    const x=(i-1.5)*.74,top=base3+steps[i],f=pcts[i],filled=f*H3;
+    box(chartV3,x,top/2,0,.7,top,.64,white,.024,.06);
+    box(chartV3,x,top-.024,.334,.56,.028,.026,glossO,.01,.012);
+    const g=group(chartV3,x,top,0);
+    pillar(g,0,0,filled,cap3,.43,.43,.05);
+    const l=label(chartLabels[i]);chartV3.add(l);
+    barsV3.push({g,l,h:filled+cap3});
+  }
+}
+const arrowV3=ribbonArrow(chartV3,[[-1.38,1.2],[-.62,1.68],[-.1,1.9],[.5,2.32],[1.22,2.84]],.068,.17,.36);
+chartV1.visible=false;chartV2.visible=false;chartV3.visible=false;
+const chartSets=[
+  {group:chartOrig,bars,arrows:[{g:arrowOrig,t0:.3,dur:1.2}]},
+  {group:chartV1,bars:barsV1,arrows:[{g:arrowV1,t0:.36,dur:1.15}]},
+  {group:chartV2,bars:barsV2,arrows:[{g:arrowV2,t0:.42,dur:1.2}]},
+  {group:chartV3,bars:barsV3,arrows:[{g:arrowV3,t0:.3,dur:1.15}]}
+];
 // Brand sculpture
-const mark=group(root,.49,.07,3.22);mark.rotation.x=-.338;const arch=new T.Shape();arch.moveTo(-1.22,.79);arch.bezierCurveTo(-.94,.8,-.835,.91,-.71,1.11);arch.lineTo(-.236,1.87);arch.bezierCurveTo(-.06,2.15,.273,2.13,.435,1.855);arch.lineTo(1.29,.55);arch.bezierCurveTo(1.57,.11,.94,-.23,.677,.145);arch.lineTo(.10,1.02);arch.quadraticCurveTo(.067,1.065,.036,1.02);arch.lineTo(-.28,.53);arch.bezierCurveTo(-.465,.24,-.814,.224,-.99,.48);arch.lineTo(-1.22,.79);extr(mark,arch,.32,.055,orange,0,0,0);const pill=group(root,-1.365,.643,3.08);pill.rotation.x=-.32;pill.rotation.z=-.54;box(pill,0,0,0,.68,1.52,.31,white,.05,.29);shade(root,.41,3.15,4.5,1.29,.27);shade(root,1.48,3.25,1.32,.52,.56,.014,0x853a20);shade(root,-1.64,3.23,1.12,.54,.49);shade(root,-.28,3.26,1.54,.66,.22,.012,0xff6200);
+const mark=group(root,.49,.07,3.22);mark.rotation.x=-.338;const arch=new T.Shape();arch.moveTo(-1.22,.99);arch.bezierCurveTo(-.95,.86,-.81,.92,-.70,1.12);arch.lineTo(-.236,1.87);arch.bezierCurveTo(-.06,2.15,.273,2.13,.435,1.855);arch.lineTo(1.29,.55);arch.bezierCurveTo(1.57,.11,.94,-.23,.677,.145);arch.lineTo(.10,1.02);arch.quadraticCurveTo(.067,1.065,.036,1.02);arch.lineTo(-.28,.53);arch.bezierCurveTo(-.465,.24,-.814,.224,-.99,.48);arch.quadraticCurveTo(-1.11,.72,-1.22,.99);extr(mark,arch,.32,.055,orange,0,0,0);
+const pill=group(root,-1.365,.643,3.22);pill.rotation.x=-.338;pill.rotation.z=-.54;box(pill,0,0,0,.68,1.52,.31,white,.05,.29);shade(root,.41,3.15,4.5,1.29,.27);shade(root,1.48,3.25,1.32,.52,.56,.014,0x853a20);shade(root,-1.64,3.23,1.12,.54,.49);shade(root,-.28,3.26,1.54,.66,.22,.012,0xff6200);
 // Arm: solve two link IK in the vertical view plane, compensating for depth along each link
 const basePivot=group(root,-2.79,0,4.58);shade(basePivot,-.13,0,1.55,1,.42);shade(basePivot,0,0,.99,.83,.4);for(let [y,r,h,m,r2] of [[.07,.365,.135,white,.395],[.18,.289,.14,white,.33],[.295,.274,.11,orange,.286],[.43,.207,.19,white,.253]])cyl(basePivot,0,y,0,r,h,m,r2);
 function joint(p,r){for(let [z,rad,depth,m] of [[0,r,r*1.52,white],[r*.76,r*.81,.035,steel],[r*.84,r*.70,.04,orange],[r*.96,r*.51,.014,orange]])cyl(p,0,0,z,rad,depth,m).rotation.x=pi/2}
 const hub=group(basePivot,0,.62,0);joint(hub,.26);const shoulderPivot=group(hub),elbowPivot=group(shoulderPivot),wristPivot=group(elbowPivot),clawGroup=group(wristPivot);joint(shoulderPivot,.19);joint(elbowPivot,.17);joint(wristPivot,.15);joint(clawGroup,.108);
 function link(p,r,R){let g=group(p);cyl(g,0,.5,0,r,.97,white,R);cyl(g,0,.16,0,r*.2+R*.81,.16,orange,R*1.02);cyl(g,0,.84,0,r*1.03,.158,orange,r*.78+R*.24);return g}let links=[link(hub,.146,.228),link(shoulderPivot,.106,.148),link(elbowPivot,.108,.136),link(wristPivot,.098,.12)];const up=new V(0,1,0);function aim(l,v){l.scale.y=v.length();l.quaternion.setFromUnitVectors(up,v.clone().normalize())}
 let fingers=[];for(let i of [-1,0,1]){let f=group(clawGroup,0,0,i===0?-.16:0);let a=group(f);a.rotation.z=i*1.01;box(a,0,-.215,0,.079,.43,.103,steel,.018);box(a,0,-.19,.011,.095,.235,.124,white,.018);let b=group(a,0,-.419,0);b.rotation.z=-i* .78;box(b,0,-.151,0,.071,.319,.1,steel,.012);box(b,0,-.314,0,.088,.08,.123,dark,.012);cyl(b,0,0,0,.056,.135,dark).rotation.x=pi/2;fingers.push({f,i})}
-let disk=group(root);disk.rotation.x=-pitch+.16;let circle=new T.Shape();circle.absarc(0,0,.358,0,2*pi,false);extr(disk,circle,.204,.037,white,0,0,0);let discShade=shade(root,-1.2,3.3,1.2,.65,.11);let pos=(x,v,z)=>new V(x,(v+S*z)/C,z),shoulder=pos(-3.02,-.92,4.28);
-function robot(drop,retract,release){let marker=getMarkerPosition('webgl',drop);disk.position.set(marker.x,marker.y,marker.z);let x=disk.position.x-.35+retract*.39,y=.17-1.526*drop+.86+retract*1.39,z=disk.position.z-.33;let dx=x+3.02,dy=y+.92,d=Math.hypot(dx,dy),u=(d*d+1.64**2-1.54**2)/(2*d),h=Math.sqrt(Math.max(0,1.64**2-u*u));const points=[hub.position.clone().add(basePivot.position),shoulder,pos(-3.02+(dx*u-dy*h)/d,-.92+(dy*u+dx*h)/d,3.54),pos(x,y,z),pos(x+.35,y-.26,z+.095)];[shoulderPivot,elbowPivot,wristPivot,clawGroup].forEach((g,i)=>{g.position.subVectors(points[i+1],points[i]);aim(links[i],g.position)});fingers.forEach(({f,i})=>f.rotation.z=i*release*.33);discShade.position.x=disk.position.x;discShade.material.opacity=.09+.38*drop}
+let disk=group(root);disk.rotation.x=-pitch+.16;let circle=new T.Shape();circle.absarc(0,0,.358,0,2*pi,false);extr(disk,circle,.204,.037,white,0,0,0);let discShade=shade(root,-1.62,3.92,1.15,.62,.42);let pos=(x,v,z)=>new V(x,(v+S*z)/C,z),shoulder=pos(-3.02,-.92,4.28);
+function robot(){
+  // Pick from ground cleanly in front of the white stem -> lift smoothly once -> STAY fixed at reference spot
+  const tOnce=lastTime<0?0:lastTime;
+  const lift=ease((tOnce-1.2)/2.6); // 0 = resting on ground in front, 1 = held permanently above white stem
+  const arc=Math.sin(Math.min(1,Math.max(0,lift))*pi);
+
+  // Ground resting position: well in front of white pill (z=3.08), touching y=0 floor plane
+  const restX=-1.62,restY=.34,restZ=3.92;
+  // Held reference spot: right above the concave cradle of the white stem matching reference.jpeg
+  const holdM=getMarkerPosition('webgl',0);
+  const holdX=holdM.x,holdY=holdM.y,holdZ=Math.max(holdM.z,3.34);
+
+  // True 3D disk trajectory with smooth vertical lift arc and forward depth clearance
+  const dX=restX+(holdX-restX)*lift;
+  const dY=restY+(holdY-restY)*lift+.28*arc;
+  const dZ=restZ+(holdZ-restZ)*lift+.14*arc;
+  disk.position.set(dX,dY,dZ);
+
+  // Real 3D claw lock: position claw on the top rim and angle fingers INWARD (-i) so dark pads clamp tightly against the disk bevel
+  const clawPos=new V(dX,dY+.63,dZ+.05);
+  const wristX=dX-.35;
+  const wristZ=dZ+.22;
+  const wristY=dY+.85;
+  const wristPos=new V(wristX,wristY,wristZ);
+  const elbowZ=Math.max(3.72,wristZ+.28);
+
+  // Two-link IK in vertical view plane (inverse of pos(x,v,z) -> v = C*y - S*z)
+  const wV=C*wristY-S*wristZ;
+  const dx=wristX+3.02,dy=wV+.92,d=Math.hypot(dx,dy);
+  const u=(d*d+1.64**2-1.54**2)/(2*d),h=Math.sqrt(Math.max(0,1.64**2-u*u));
+  const points=[
+    hub.position.clone().add(basePivot.position),
+    shoulder,
+    pos(-3.02+(dx*u-dy*h)/d,-.92+(dy*u+dx*h)/d,elbowZ),
+    wristPos,
+    clawPos
+  ];
+  [shoulderPivot,elbowPivot,wristPivot,clawGroup].forEach((g,i)=>{
+    g.position.subVectors(points[i+1],points[i]);
+    aim(links[i],g.position);
+  });
+  fingers.forEach(({f,i})=>f.rotation.z=-i*.03);
+
+  // Real 3D contact shadow locked directly beneath disk (x,z), sharper on ground, softer & wider when lifted
+  const heightNorm=Math.min(1,Math.max(0,(dY-restY)/(holdY-restY)));
+  discShade.position.x=dX;
+  discShade.position.z=dZ;
+  discShade.scale.set(1+.28*heightNorm,1+.24*heightNorm,1);
+  discShade.material.opacity=.46-.32*heightNorm;
+}
 let w,h,lastTime=-1;function resize(){w=canvas.clientWidth;h=canvas.clientHeight;if(!w||!h)return;lastTime=-1;renderer.setSize(w,h,false);let u=Math.max(8.39/w,6.34/h);Object.assign(cam,{left:-w*u/2,right:w*u/2,top:h*u/2,bottom:-h*u/2});cam.updateProjectionMatrix()}new ResizeObserver(resize).observe(canvas);resize();
 draw=(t,drop,retract,release)=>{if(reducedMotion&&lastTime===t)return;lastTime=t;let yaw=pi/4+px*.041,ang=pitch-ty*.036;const focus=new V(0,.14,0);cam.position.set(24*Math.cos(ang)*Math.sin(yaw),24*Math.sin(ang),24*Math.cos(ang)*Math.cos(yaw)).add(focus);cam.lookAt(focus);robot(drop,retract,release);
 for(let {puff,x,z,i,j} of clouds){let k=(j/8+t*.175+i*.19)%1;puff.position.set(x-.18*k+.054*Math.sin(6*k+i*5),1.76+.59*k,z+.075*Math.cos(k*11+i));puff.scale.setScalar((.066+.082*k)*Math.min(1,6*k,5*(1-k)))}
-bars.forEach(({g,l,h},i)=>{let k=Math.max(.001,ease((t-.127*i)/1.04));g.scale.y=k;l.position.set(g.position.x,.13+h*k+.285,0);l.material.opacity=k});let a=ease(t/1.46);screen(arrowGroup,1.215-.26*(1-a),1.647-.87*(1-a)+.046*Math.sin(1.68*t),-.11);arrowGroup.scale.setScalar(.001+.999*a);renderer.render(scene,cam);const markerScreen=disk.getWorldPosition(new V()).project(cam);canvas.dataset.markerDrop=String(drop);canvas.dataset.markerScreenPosition=JSON.stringify({x:markerScreen.x*.5+.5,y:.5-markerScreen.y*.5})};
+for(const set of chartSets)if(set.group.visible){set.bars.forEach(({g,l,h},i)=>{const k=Math.max(.001,ease((t-.12*i)/1.04));g.scale.y=k;l.position.set(g.position.x,g.position.y+h*k+.235,0);l.material.opacity=k});set.arrows.forEach(({g,t0,dur})=>{g.scale.x=Math.max(.001,ease((t-t0)/dur))})}
+renderer.render(scene,cam);const markerScreen=disk.getWorldPosition(new V()).project(cam);canvas.dataset.markerDrop=String(drop);canvas.dataset.markerScreenPosition=JSON.stringify({x:markerScreen.x*.5+.5,y:.5-markerScreen.y*.5})};
 </script>
 <script>
 // Lightweight illustrated renderer for devices without WebGL2 or CDN access.
@@ -151,7 +425,5 @@ shadow(4,168,205,35,.24);shadow(147,176,70,13,.48);shadow(-156,174,59,14,.5);c.s
 shadow(-291,250,85,24,.43);cylinder(-282,252,36,11);cylinder(-282,240,28,16,true);cylinder(-282,226,25,29);let {x,y}=getMarkerPosition('2d',d),X=x+39*r,Y=y-139*r;el.dataset.markerDrop=String(d);el.dataset.markerScreenPosition=JSON.stringify({x:.5+(x+px*4)*Math.min(W/839,H/614)/W,y:.5+(y+py*3)*Math.min(W/839,H/614)/H});let joints=[[-282,196],[-309,94],[-237-108*d, -42-15*r], [X-35,Y-86],[X,Y-60]];for(let i=0;i<4;i++)limb(joints[i],joints[i+1],[37,24,21,18][i]);joints.forEach(([a,b],i)=>bearing(a,b,[24,18,16,15,10][i]));for(let i of [-1,1]){poly([[X,Y-60],[X+i*35,Y-38],[X+i*(43+18*o),Y-4]],null,'#687681',8);line(X,Y-60,X+i*35,Y-38,6,'#edf3f7')}
 shadow(x,175,49,10,.12+d*.38);oval(x-4,y-2,41,41,'#94a1b0');oval(x,y,41,41,'#fff');oval(x,y+1,38,38,gradient(x-38,y-38,x+30,y+30,'#fff','#d9e1e9'))}}
 if(!window.WebGL2RenderingContext||!document.createElement('canvas').getContext('webgl2'))illustration();else setTimeout(illustration,4500);
-</script><!-- impeccable-live-start -->
-<script src="http://localhost:8400/live.js?token=5aa1aa9e-c905-4eb2-88ee-c3017a6c38c1"></script>
-<!-- impeccable-live-end -->
+</script>
 </body></html>
