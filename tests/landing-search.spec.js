@@ -4,10 +4,13 @@ test('hero search opens the catalog with matching machines', async ({ page }) =>
   await page.route('https://cdn.jsdelivr.net/npm/three@latest/build/three.module.js', (route) => route.abort());
   await page.goto('/');
 
-  const search = page.locator('#hero-query');
+  const search = page.locator('.hero-search input[name="q"]');
   await expect(search).toHaveAccessibleName('نام دستگاه یا صنعت');
   await expect(page.locator('.hero-search-label')).toHaveCount(0);
   await expect(page.locator('.hero-search-control > svg')).toHaveCount(0);
+  const searchOrb = page.locator('.hero-search .lg-round-submit');
+  await expect(searchOrb).toHaveAccessibleName('جست‌وجو');
+  await expect(searchOrb.locator('svg')).toHaveCount(1);
   await search.fill('تراش');
   await search.press('Enter');
 
@@ -38,7 +41,6 @@ test('header keeps its navigation and registration CTA aligned and accessible', 
   const brand = page.getByRole('link', { name: 'صفحهٔ اصلی ایران ماشینری' });
   const cta = page.getByRole('button', { name: 'ثبت شرکت' });
   const nav = page.getByRole('navigation', { name: 'ناوبری اصلی' });
-  const searchButton = page.locator('.hero-search .primary');
   const textIsLeftOfIcon = (control) => control.evaluate((element) => {
     const textNode = [...element.childNodes].find(
       (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()
@@ -51,7 +53,7 @@ test('header keeps its navigation and registration CTA aligned and accessible', 
     return textRange.getBoundingClientRect().right <= icon.getBoundingClientRect().left;
   });
   const checkIconOrder = async () => {
-    for (const control of [brand, cta, searchButton]) {
+    for (const control of [brand, cta]) {
       expect(await textIsLeftOfIcon(control)).toBe(true);
     }
   };
