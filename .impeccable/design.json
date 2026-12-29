@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T06:33:28.555Z",
+  "title": "Design System: ایران ماشینری",
+  "extensions": {
+    "colorMeta": {
+      "primary-accent": {
+        "role": "primary",
+        "displayName": "Reference Brand Orange",
+        "canonical": "#f64403",
+        "tonalRamp": [
+          "#4c1300",
+          "#762000",
+          "#a12d01",
+          "#cc3802",
+          "#f64403",
+          "#ff7440",
+          "#ffa380",
+          "#ffe1d6"
+        ]
+      },
+      "primary-action": {
+        "role": "primary",
+        "displayName": "Industrial Action Orange",
+        "canonical": "#fa5607",
+        "tonalRamp": [
+          "#4d1800",
+          "#782800",
+          "#a43801",
+          "#cf4703",
+          "#fa5607",
+          "#ff8042",
+          "#ffac82",
+          "#ffe5d8"
+        ]
+      },
+      "navy-action": {
+        "role": "neutral",
+        "displayName": "Smoked Navy Action",
+        "canonical": "#152a41",
+        "tonalRamp": [
+          "#0a1521",
+          "#102031",
+          "#152a41",
+          "#234160",
+          "#345980",
+          "#55799e",
+          "#8ba6c2",
+          "#dbe4ee"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Command Navy Ink",
+        "canonical": "#13283f",
+        "tonalRamp": [
+          "#09131e",
+          "#0f2032",
+          "#13283f",
+          "#223f5f",
+          "#36587e",
+          "#5a799c",
+          "#8ea7c2",
+          "#dde6ef"
+        ]
+      },
+      "muted-copy": {
+        "role": "neutral",
+        "displayName": "Editorial Body Slate",
+        "canonical": "#4e6379",
+        "tonalRamp": [
+          "#1d2731",
+          "#2b3846",
+          "#3b4c5e",
+          "#4e6379",
+          "#697e94",
+          "#899db1",
+          "#b0becd",
+          "#e4e9ee"
+        ]
+      },
+      "mist-middle": {
+        "role": "neutral",
+        "displayName": "Mist Canvas Middle",
+        "canonical": "#ebf2f7",
+        "tonalRamp": [
+          "#2d404f",
+          "#455e73",
+          "#648199",
+          "#8aa4b8",
+          "#b2c6d6",
+          "#d2e0ea",
+          "#ebf2f7",
+          "#f7fafc"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Pure White Surface",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262a2e",
+          "#454a50",
+          "#686f76",
+          "#8d949b",
+          "#b3b8be",
+          "#d5d8dc",
+          "#ededef",
+          "#ffffff"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Single-line desktop hero title ('ایران ماشینری'); wraps naturally on mobile."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Modal dialog titles."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Header wordmark shown on desktop (> 940px)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Concise hero lead paragraph aligned with PRODUCT.md."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Supporting descriptions under feature benefits."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary action and Smoked Navy Liquid Glass CTA labels."
+      },
+      "menu-trigger": {
+        "displayName": "Menu Trigger",
+        "purpose": "Liquid Glass 'منو' capsule label."
+      }
+    },
+    "shadows": [
+      {
+        "name": "spotlight-glass",
+        "value": "0 14px 34px rgba(19,40,63,.08), 0 2px 6px rgba(19,40,63,.04), inset 0 1px 1.5px rgba(255,255,255,.96), inset 0 -1px 1px rgba(19,40,63,.05)",
+        "purpose": "Hero Frosted Spotlight Capsule search bar."
+      },
+      {
+        "name": "liquid-feature-capsule",
+        "value": "0 16px 32px -12px rgba(19,40,63,.13), 0 3px 8px rgba(19,40,63,.04), inset 0 1.5px 2px #fff, inset 0 -1px 2px rgba(19,40,63,.06)",
+        "purpose": "Floating Liquid Glass feature capsules (.im-cap)."
+      },
+      {
+        "name": "tilt-badge-navy",
+        "value": "0 10px 20px -6px rgba(19,40,63,.35), inset 0 1.5px 1.5px rgba(255,255,255,.28)",
+        "purpose": "Tilted navy volumetric icon badge (.im-tilt)."
+      },
+      {
+        "name": "tilt-badge-orange",
+        "value": "0 10px 20px -6px rgba(246,68,3,.42), inset 0 1.5px 1.5px rgba(255,255,255,.36)",
+        "purpose": "Tilted orange volumetric icon badge (even .im-tilt)."
+      },
+      {
+        "name": "glass-capsule",
+        "value": "0 8px 24px rgba(19,40,63,.08), 0 1px 2px rgba(19,40,63,.05), inset 0 1px 1px rgba(255,255,255,.94), inset 0 -1px 1px rgba(19,40,63,.06)",
+        "purpose": "Floating Liquid Glass menu trigger capsule."
+      },
+      {
+        "name": "glass-panel",
+        "value": "0 22px 48px rgba(19,40,63,.16), 0 4px 12px rgba(19,40,63,.06), inset 0 1px 1px rgba(255,255,255,.96), inset 0 -1px 2px rgba(19,40,63,.06)",
+        "purpose": "Opened Liquid Glass navigation dropdown panel."
+      },
+      {
+        "name": "smoked-cta",
+        "value": "0 6px 16px rgba(19,40,63,.11), inset 0 1px 1px rgba(255,255,255,.3)",
+        "purpose": "Smoked Navy Liquid Glass company registration CTA."
+      },
+      {
+        "name": "modal-dialog",
+        "value": "0 18px 90px #13283f33",
+        "purpose": "Elevated native dialog surface."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-glass",
+        "value": "cubic-bezier(.22,1,.36,1)",
+        "purpose": "Spring-like hover, icon morph, and dropdown entrance curves."
+      },
+      {
+        "name": "duration-glass-in",
+        "value": "0.24s",
+        "purpose": "Liquid Glass dropdown reveal animation."
+      },
+      {
+        "name": "duration-bars",
+        "value": "0.26s",
+        "purpose": "Two-bar menu icon morph into close (×) glyph."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "desktop-wide",
+        "value": "1180px"
+      },
+      {
+        "name": "desktop-compact",
+        "value": "1100px"
+      },
+      {
+        "name": "tablet",
+        "value": "940px"
+      },
+      {
+        "name": "mobile",
+        "value": "760px"
+      },
+      {
+        "name": "mobile-stack",
+        "value": "580px"
+      },
+      {
+        "name": "mobile-narrow",
+        "value": "420px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Smoked Navy Liquid Glass CTA",
+      "kind": "button",
+      "refersTo": "button-cta-glass",
+      "description": "Primary header pill CTA for company registration.",
+      "html": "<button type=\"button\" class=\"ds-cta-glass\"><span>ثبت شرکت</span><svg viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"#ff6a22\" stroke-width=\"1.9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 19 19 5M6 5h13v13\"/></svg></button>",
+      "css": ".ds-cta-glass{direction:rtl;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-width:142px;height:46px;padding:0 22px;border:1px solid rgba(255,255,255,.24);border-radius:999px;background:linear-gradient(155deg,rgba(28,54,82,.72) 0%,rgba(16,35,55,.62) 100%);backdrop-filter:blur(20px) saturate(185%);color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;font-size:14px;font-weight:700;letter-spacing:-.1px;box-shadow:0 6px 16px rgba(19,40,63,.11),inset 0 1px 1px rgba(255,255,255,.3);cursor:pointer;transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s ease,background .2s ease}.ds-cta-glass:hover{background:linear-gradient(155deg,rgba(32,62,94,.9) 0%,rgba(19,40,63,.8) 100%);transform:translateY(-1px);box-shadow:0 14px 32px rgba(19,40,63,.28),inset 0 1px 1.5px rgba(255,255,255,.42),inset 0 -1px 1.5px rgba(246,68,3,.25)}.ds-cta-glass:focus-visible{outline:3px solid #fa7029;outline-offset:4px}.ds-cta-glass:active{transform:translateY(0)}"
+    },
+    {
+      "name": "Liquid Glass Menu Capsule",
+      "kind": "nav",
+      "refersTo": "button-menu-glass",
+      "description": "Translucent capsule trigger opening the floating navigation panel.",
+      "html": "<button type=\"button\" class=\"ds-menu-capsule\"><span class=\"ds-bars\"><i></i><i></i></span><span>منو</span></button>",
+      "css": ".ds-menu-capsule{direction:rtl;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 16px;border-radius:999px;background:rgba(255,255,255,.36);backdrop-filter:blur(20px) saturate(190%);border:1px solid rgba(255,255,255,.74);box-shadow:0 8px 24px rgba(19,40,63,.08),0 1px 2px rgba(19,40,63,.05),inset 0 1px 1px rgba(255,255,255,.94),inset 0 -1px 1px rgba(19,40,63,.06);color:#13283f;font-family:Vazirmatn,Tahoma,sans-serif;font-size:13.5px;font-weight:600;cursor:pointer;transition:transform .2s cubic-bezier(.22,1,.36,1),background .2s ease,color .2s ease,border-color .2s ease}.ds-bars{display:inline-flex;flex-direction:column;gap:5px;width:18px}.ds-bars i{display:block;height:1.8px;border-radius:999px;background:currentColor}.ds-bars i:first-child{width:18px}.ds-bars i:last-child{width:12px}.ds-menu-capsule:hover{background:rgba(255,255,255,.52);transform:translateY(-.5px)}.ds-menu-capsule:focus-visible{outline:3px solid #fa7029;outline-offset:4px}.ds-menu-capsule:active{color:#f64403;border-color:rgba(246,68,3,.36)}"
+    },
+    {
+      "name": "Frosted Spotlight Search Bar",
+      "kind": "input",
+      "refersTo": "search-spotlight",
+      "description": "Hero iOS 26 Liquid Glass search capsule whose field carries no inner icon (placeholder only) and whose 44px smoked navy submit orb holds the sole mirrored magnifier icon.",
+      "html": "<form class=\"ds-spotlight\" role=\"search\" aria-label=\"جست‌وجوی ماشین‌آلات\"><div class=\"ds-spotlight-control\"><input name=\"q\" type=\"search\" enterkeyhint=\"search\" autocomplete=\"off\" aria-label=\"نام دستگاه یا صنعت\" placeholder=\"جست‌وجوی دستگاه، خط تولید یا صنعت…\"><button class=\"ds-orb\" type=\"submit\" aria-label=\"جست‌وجو\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg></button></div></form>",
+      "css": ".ds-spotlight{direction:rtl;width:100%;max-width:540px}.ds-spotlight-control{display:flex;align-items:center;gap:10px;padding:7px 14px 7px 7px;border-radius:999px;background:linear-gradient(155deg,rgba(255,255,255,.56) 0%,rgba(255,255,255,.28) 100%);backdrop-filter:blur(26px) saturate(195%);border:1px solid rgba(255,255,255,.78);box-shadow:0 14px 34px rgba(19,40,63,.08),0 2px 6px rgba(19,40,63,.04),inset 0 1px 1.5px rgba(255,255,255,.96),inset 0 -1px 1px rgba(19,40,63,.05);transition:box-shadow .25s ease,background .25s ease,border-color .25s ease}.ds-spotlight-control:focus-within{outline:none;background:linear-gradient(155deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.44) 100%);border-color:rgba(255,255,255,.95);box-shadow:0 18px 40px rgba(19,40,63,.12),0 0 0 3px rgba(246,68,3,.14),inset 0 1px 2px #fff}.ds-spotlight input{flex:1;min-width:0;border:0;background:transparent;padding:10px 4px;text-align:right;font-family:Vazirmatn,Tahoma,sans-serif;font-size:14.5px;font-weight:500;color:#13283f;outline:none}.ds-spotlight input::placeholder{color:#6b8096}.ds-orb{width:44px;height:44px;padding:0;min-width:44px;border-radius:999px;border:1px solid rgba(255,255,255,.24);background:linear-gradient(155deg,rgba(26,51,78,.86),rgba(15,34,54,.76));box-shadow:0 6px 16px rgba(19,40,63,.16),inset 0 1px 1px rgba(255,255,255,.34);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none;cursor:pointer;transition:transform .2s cubic-bezier(.22,1,.36,1),background .2s ease,box-shadow .2s ease}.ds-orb svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;transform:scaleX(-1)}.ds-orb:hover{background:linear-gradient(155deg,#f64403,#d93800);color:#fff;transform:scale(1.04)}.ds-orb:focus-visible{outline:3px solid #fa7029;outline-offset:3px}.ds-orb:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Glass Dropdown Panel",
+      "kind": "custom",
+      "refersTo": "menu-panel",
+      "description": "Floating translucent panel hosting secondary navigation items.",
+      "html": "<div class=\"ds-menu-panel\"><a href=\"#\">ناحیهٔ کاربری</a><a href=\"#\">مقالات</a><button type=\"button\">ارتباط</button></div>",
+      "css": ".ds-menu-panel{direction:rtl;width:248px;background:linear-gradient(155deg,rgba(255,255,255,.64) 0%,rgba(255,255,255,.38) 55%,rgba(235,242,247,.5) 100%);backdrop-filter:blur(28px) saturate(210%);border:1px solid rgba(255,255,255,.78);border-radius:22px;padding:8px;display:flex;flex-direction:column;gap:4px;box-shadow:0 22px 48px rgba(19,40,63,.16),0 4px 12px rgba(19,40,63,.06),inset 0 1px 1px rgba(255,255,255,.96)}.ds-menu-panel>*{display:flex;align-items:center;min-height:46px;padding:0 14px;border-radius:14px;border:0;background:transparent;color:#13283f;font-family:Vazirmatn,Tahoma,sans-serif;font-size:14.5px;font-weight:600;text-decoration:none;text-align:right;cursor:pointer;transition:background .18s ease,color .18s ease}.ds-menu-panel>*:hover{background:rgba(255,255,255,.62);color:#f64403}.ds-menu-panel>*:focus-visible{outline:3px solid #fa7029;outline-offset:-2px}.ds-menu-panel>*:active{background:rgba(255,255,255,.78)}"
+    },
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-emphasis industrial orange button for modal/primary submissions.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\">ارسال درخواست</button>",
+      "css": ".ds-btn-primary{direction:rtl;display:inline-flex;align-items:center;justify-content:center;gap:18px;height:58px;padding:0 24px;border:0;border-radius:12px;background:#fa5607;color:#fff;font-family:Vazirmatn,Tahoma,sans-serif;font-size:14px;font-weight:700;box-shadow:0 9px 22px #ff5c0028;cursor:pointer;transition:.2s}.ds-btn-primary:hover{background:#df4800;transform:translateY(-2px)}.ds-btn-primary:focus-visible{outline:3px solid #fa7029;outline-offset:4px}.ds-btn-primary:active{transform:translateY(0)}"
+    },
+    {
+      "name": "Tilted Volumetric Feature Capsule",
+      "kind": "custom",
+      "refersTo": "feature-capsule",
+      "description": "Floating iOS 26 Liquid Glass feature capsule with tilted duotone badge.",
+      "html": "<div class=\"ds-cap\"><span class=\"ds-tilt\"><svg viewBox=\"0 0 32 32\" width=\"28\" height=\"28\" fill=\"none\"><circle cx=\"14\" cy=\"14\" r=\"7\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"m19.5 19.5 6 6\" stroke=\"#ff7a33\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg></span><div class=\"ds-cap-text\"><span class=\"ds-cap-tag\">جست‌وجو</span><strong>بر اساس صنعت</strong><small>یافتن دستگاه مرتبط</small></div></div>",
+      "css": ".ds-cap{direction:rtl;display:inline-flex;align-items:center;gap:14px;padding:16px 18px 16px 16px;border-radius:999px;background:linear-gradient(145deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.28) 100%);backdrop-filter:blur(26px) saturate(210%);border:1px solid rgba(255,255,255,.9);box-shadow:0 16px 32px -12px rgba(19,40,63,.13),0 3px 8px rgba(19,40,63,.04),inset 0 1.5px 2px #fff,inset 0 -1px 2px rgba(19,40,63,.06);font-family:Vazirmatn,Tahoma,sans-serif;transition:transform .28s cubic-bezier(.22,1,.36,1),border-color .28s ease}.ds-cap:hover{transform:translateY(-4px) scale(1.015);border-color:rgba(246,68,3,.36)}.ds-tilt{width:54px;height:54px;flex:none;border-radius:18px;display:grid;place-items:center;background:linear-gradient(150deg,#1a3654,#11263c);box-shadow:0 10px 20px -6px rgba(19,40,63,.35),inset 0 1.5px 1.5px rgba(255,255,255,.28);transform:rotate(-8deg);transition:transform .32s cubic-bezier(.22,1,.36,1)}.ds-cap:hover .ds-tilt{transform:rotate(0deg) scale(1.06)}.ds-cap-tag{display:block;font-size:10.5px;font-weight:700;color:#f64403}.ds-cap-text strong{display:block;font-size:15px;font-weight:800;color:#13283f}.ds-cap-text small{display:block;margin-top:3px;font-size:11.8px;color:#52677d}"
+    }
+  ],
+  "narrative": {
+    "northStar": "«اتاق فرمان صنعت»",
+    "overview": "ایران ماشینری اتاق فرمانی آرام، دقیق و مدرن برای صنعت ماشین‌سازی است. روی بوم مه‌آلود سرد (#dce8f2 تا #e4eff8)، عناصر کنترلی به‌صورت کپسول‌های شیشهٔ مایع (Liquid Glass) شناور می‌شوند تا بدون شلوغی بصری، تمرکز روی عنوان اصلی، جست‌وجوی سریع و صحنهٔ صنعتی باقی بماند.\n\nنارنجی نشان‌گر هویت و اقدام اصلی است اما سهم آن محدود و حساب‌شده است؛ در بخش‌های غیرمحوری، سرمه‌ای عمیق (#13283f / #152a41) و لایه‌های نیمه‌شفاف سفید هدایت نگاه کاربر را بر عهده می‌گیرند. تایپوگرافی کاملاً با Vazirmatn و جهت راست‌به‌چپ (RTL) اجرا می‌شود تا دقت صنعتی و خوانایی فارسی هم‌زمان حفظ شود.",
+    "keyCharacteristics": [
+      "زمینهٔ مه‌آلود سرد و یکدست به‌جای کارت‌بندی هر ردیف.",
+      "کنترل‌های شناور کپسولی با بافت Liquid Glass (شفافیت، محوشدگی پس‌زمینه، حاشیهٔ براق بالایی و سایهٔ ملایم).",
+      "سربرگ خلوت و تک‌عمل‌محور: نشان برند فقط در دسکتاپ، کپسول منو با زیرمنوی شیشه‌ای و دکمهٔ ثبت شرکت سرمه‌ای دودی.",
+      "تیتر تک‌خطی در دسکتاپ با کنتراست واضح میان سرمه‌ای عمیق و نارنجی مرجع (#f64403)."
+    ],
+    "rules": [
+      {
+        "name": "The Orange Is Action Rule",
+        "body": "نارنجی را برای هویت نشان، واژهٔ کلیدی تیتر، آیکون‌های مزیت و اقدام اصلی نگه دارید؛ هیچ سطح بزرگی را با نارنجی پر نکنید.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mist Foundation Rule",
+        "body": "زمینهٔ مه‌آلود سرد را بدون کارت‌های مات اضافی حفظ کنید تا لایه‌های شیشهٔ مایع و صحنهٔ سه‌بعدی به‌درستی بدرخشند.",
+        "section": "colors"
+      },
+      {
+        "name": "The Persian Clarity Rule",
+        "body": "سلسله‌مراتب را با اندازه، وزن و فاصلهٔ خطوط بسازید؛ در متن‌های بدنه از فاصله‌گذاری فشرده یا حروف‌چینی تزئینی پرهیز کنید.",
+        "section": "typography"
+      },
+      {
+        "name": "The Intentional Depth Rule",
+        "body": "عمق و محوشدگی پس‌زمینه (backdrop-filter) را فقط برای کنترل‌های شناور شیشه‌ای و لایه‌های بازشده به کار ببرید؛ به ردیف مزیت‌ها و متن اصلی سایه ندهید.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Shape-by-Layer Rule",
+        "body": "کنترل‌های شناور هم‌تراز همگی کپسولی (999px) هستند؛ با افزایش ابعاد لایهٔ بازشده، شعاع گوشه در بازهٔ 14px تا 24px هماهنگ باقی می‌ماند.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do زبان بصری Liquid Glass (شفافیت، backdrop-filter و درخشش داخلی لبهٔ بالا) را روی کنترل‌های شناور سربرگ و جست‌وجو یکپارچه حفظ کنید.",
+      "Do نشان و نام برند (.site-header .brand) را فقط در عرض بالای 940px نشان دهید تا سربرگ موبایل خلوت بماند.",
+      "Do نسبت آرام زمینهٔ مه‌آلود (#dce8f2 → #e4eff8)، مرکب سرمه‌ای (#13283f) و تأکید محدود نارنجی مرجع (#f64403) را رعایت کنید.",
+      "Do جهت راست‌به‌چپ (dir=\"rtl\") و خوانایی Vazirmatn را در تمام اجزای متنی حفظ کنید و direction: ltr را فقط به صحنهٔ سه‌بعدی محدود سازید.",
+      "Do ادعاهای متن صفحه را با PRODUCT.md هماهنگ و بدون ادعای اثبات‌نشده نگه دارید."
+    ],
+    "donts": [
+      "Don't نارنجی را به‌عنوان زمینهٔ گسترده یا روی چند عنصر هم‌تراز به کار نبرید؛ کپسول «ثبت شرکت» و دکمهٔ ارسال جست‌وجو باید در حالت عادی سرمه‌ای دودی بمانند.",
+      "Don't به عناصر ثابت تزئینی یا متن اصلی سایه و حاشیهٔ ضخیم بدهید؛ برای بخش امکانات از همان کپسول‌های نیمه‌شفاف Liquid Glass (.im-cap) با نشان‌های زاویه‌دار استفاده کنید، نه کارت‌های مات سنگین.",
+      "Don't ناوبری خطی تکراری و خط جداکنندهٔ عمودی را به سربرگ برگردانید؛ ساختار فعلی تک‌کپسول منو را حفظ کنید.",
+      "Don't دکمه‌ها یا برچسب‌های فارسی را طوری فشرده کنید که خوانایی یا فضای لمس 44px از بین برود."
+    ]
+  },
+  "designMdFingerprint": {
+    "algorithm": "sha256",
+    "normalization": "lf-v1",
+    "digest": "798180a12db6afab26b0111457c90284c7d7cce1415e8ac05f4ba70474f40ac5"
+  }
+}
